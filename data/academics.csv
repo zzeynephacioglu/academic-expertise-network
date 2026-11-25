@@ -1,0 +1,117 @@
+name,title,university,department,topics
+Prof. Dr. Ahmet Kaya,Prof. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Computer Vision
+Doç. Dr. Selin Doğan,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Machine Learning;Data Mining
+Dr. Öğr. Üyesi Mehmet Şen,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Cryptography;Computer Networks
+Dr. Öğr. Üyesi Emre Öztürk,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Embedded Systems;Internet of Things
+Doç. Dr. Ayşe Gündüz,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Cloud Computing;Distributed Systems
+Prof. Dr. Halil Altun,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Computer Vision;Robotics
+Prof. Dr. Pınar Karagöz,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Machine Learning;Database Systems
+Doç. Dr. Sinan Kalkan,Doç. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Computer Vision;Cognitive Systems
+Dr. Öğr. Üyesi Pelin Angın,Dr. Öğr. Üyesi,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Cloud Computing;Cyber Security;Internet of Things
+Prof. Dr. Zehra Çataltepe,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Artificial Intelligence;Bioinformatics
+Prof. Dr. Berk Canberk,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Internet of Things;Wireless Sensor Networks
+Doç. Dr. Gökhan İnce,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Human-Computer Interaction;Robotics;Computer Graphics
+Dr. Öğr. Üyesi Yusuf Yaslan,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Deep Learning;Signal Processing
+Prof. Dr. Cem Ersoy,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Internet of Things
+Prof. Dr. Lale Akarun,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Human-Computer Interaction;Image Processing
+Doç. Dr. Suzan Üsküdarlı,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Social Network Analysis;Semantic Web
+Dr. Öğr. Üyesi Arzucan Özgür,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Bioinformatics;Machine Learning
+Prof. Dr. Nizamettin Aydın,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Signal Processing;Data Mining
+Prof. Dr. Banu Diri,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Artificial Intelligence;Machine Learning
+Doç. Dr. Mehmet Fatih Amasyalı,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Data Mining
+Dr. Öğr. Üyesi Sırma Yavuz,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Artificial Intelligence;Embedded Systems
+Prof. Dr. İlyas Çiçekli,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Information Retrieval;Machine Learning
+Prof. Dr. Erkut Erdem,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Deep Learning;Image Processing
+Doç. Dr. Aykut Erdem,Doç. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Computer Graphics
+Dr. Öğr. Üyesi Adnan Özsoy,Dr. Öğr. Üyesi,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;Cloud Computing;High Performance Computing
+Prof. Dr. Özgür Ulusoy,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Database Systems;Information Retrieval;Big Data
+Prof. Dr. Cevdet Aykanat,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;High Performance Computing;Graph Algorithms
+Doç. Dr. Çiğdem Gündüz Demir,Doç. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Medical Image Processing;Machine Learning
+Dr. Öğr. Üyesi Hamdi Dibeklioğlu,Dr. Öğr. Üyesi,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Human-Computer Interaction;Computer Vision;Deep Learning
+Prof. Dr. Deniz Yuret,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Deep Learning;Artificial Intelligence
+Prof. Dr. Attila Gürsoy,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Parallel Computing;Computational Biology
+Doç. Dr. Didem Gözüpek,Doç. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Graph Algorithms;Wireless Communications
+Dr. Öğr. Üyesi Fatma Güney,Dr. Öğr. Üyesi,Koç Üniversitesi,Bilgisayar Mühendisliği,Autonomous Vehicles;Computer Vision;Deep Learning
+Prof. Dr. Berrin Yanıkoğlu,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Pattern Recognition
+Prof. Dr. Erkay Savaş,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Cryptography;Cyber Security;Embedded Systems
+Doç. Dr. Kamer Kaya,Doç. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,High Performance Computing;Graph Algorithms;Parallel Computing
+Dr. Öğr. Üyesi Öznur Özkasap,Dr. Öğr. Üyesi,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Distributed Systems;Cloud Computing;Peer-to-Peer Networks
+Prof. Dr. Yusuf Sinan Akgül,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Human-Computer Interaction;Machine Learning
+Prof. Dr. Erkan Zergeroğlu,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Control Systems;Embedded Systems
+Doç. Dr. Alp Arslan Bayrakçı,Doç. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Embedded Systems;Hardware Security
+Dr. Öğr. Üyesi Hasari Çelebi,Dr. Öğr. Üyesi,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Wireless Communications;Computer Networks;Cognitive Radio
+Prof. Dr. Aylin Kantarcı,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cloud Computing;Distributed Systems
+Prof. Dr. Rıza Cenk Erdur,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Software Engineering;Multi-Agent Systems
+Doç. Dr. Murat Osman Ünalır,Doç. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Artificial Intelligence;Formal Methods
+Prof. Dr. Alp Kut,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Database Systems;Data Mining;Information Retrieval
+Prof. Dr. Adil Alpkoçak,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Information Retrieval;Multimedia Systems;Data Mining
+Doç. Dr. Derya Birant,Doç. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Machine Learning;Big Data
+Prof. Dr. Şeref Sağıroğlu,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Big Data;Artificial Intelligence
+Prof. Dr. M. Ali Akcayol,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Machine Learning;Computer Networks
+Doç. Dr. Uraz Yavanboğlu,Doç. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Artificial Intelligence;Data Science
+Prof. Dr. Haluk Rahmi Topçuoğlu,Prof. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;Evolutionary Algorithms;Cloud Computing
+Prof. Dr. Ömer Korçak,Prof. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Internet of Things;Distributed Systems
+Doç. Dr. Ali Haydar Özer,Doç. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Data Mining;Machine Learning
+Prof. Dr. Refik Samet,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Computer Graphics;Image Processing;Cyber Security
+Doç. Dr. Erdoğan Doğdu,Doç. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Big Data;Database Systems;Data Science
+Dr. Öğr. Üyesi Derya Yiltas,Dr. Öğr. Üyesi,Ankara Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Cloud Computing;Internet of Things
+Prof. Dr. Oğuz Ergin,Prof. Dr.,TOBB ETÜ,Bilgisayar Mühendisliği,Computer Architecture;Embedded Systems;Hardware Security
+Doç. Dr. Alper Özpınar,Doç. Dr.,TOBB ETÜ,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Internet of Things
+Dr. Öğr. Üyesi Berkay Aydin,Dr. Öğr. Üyesi,TOBB ETÜ,Bilgisayar Mühendisliği,Big Data;Spatial Data Analysis;Data Mining
+Prof. Dr. Uğur Erkan,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Cyber Security;Machine Learning
+Doç. Dr. Mustafa Uçar,Doç. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Robotics;Computer Networks
+Dr. Öğr. Üyesi Zekeriya Tüfekci,Dr. Öğr. Üyesi,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Speech Processing;Natural Language Processing;Pattern Recognition
+Prof. Dr. Vasif Nabiyev,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Algorithms;Computer Graphics
+Doç. Dr. Tuğrul Çavdar,Doç. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Cyber Security
+Dr. Öğr. Üyesi Bekir Dizdaroğlu,Dr. Öğr. Üyesi,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Machine Learning;Computer Vision
+Prof. Dr. Derviş Karaboğa,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Swarm Intelligence;Optimization
+Prof. Dr. Celal Öztürk,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Swarm Intelligence;Artificial Intelligence;Data Mining
+Doç. Dr. Alper Baştürk,Doç. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Image Processing;Deep Learning
+Prof. Dr. Ümit Deniz Uluşar,Prof. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Signal Processing;Bioinformatics
+Doç. Dr. Melike Şah,Doç. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Artificial Intelligence;Computer Vision
+Dr. Öğr. Üyesi Fatih Tosun,Dr. Öğr. Üyesi,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Computer Networks;Cryptography
+Prof. Dr. Nejat Yumuşak,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Fuzzy Logic;Data Mining
+Prof. Dr. Ahmet Zengin,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
+Doç. Dr. Devrim Akgün,Doç. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Signal Processing
+Prof. Dr. Yaşar Becerikli,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Robotics;Artificial Intelligence;Neural Networks
+Prof. Dr. Kerem Küçük,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Internet of Things;Wireless Sensor Networks;Cloud Computing
+Doç. Dr. Suhap Şahin,Doç. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Computer Architecture;Robotics
+Prof. Dr. Kadir Kılıç,Prof. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Decision Support Systems;Data Mining;Artificial Intelligence
+Doç. Dr. Kemal Özkan,Doç. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;Pattern Recognition
+Dr. Öğr. Üyesi Metin Özkan,Dr. Öğr. Üyesi,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Web Technologies;Database Systems
+Prof. Dr. Alper Bilge,Prof. Dr.,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems;Data Mining;Machine Learning
+Doç. Dr. Serkan Günal,Doç. Dr.,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Pattern Recognition;Machine Learning;Biometrics
+Dr. Öğr. Üyesi Cihan Kaleli,Dr. Öğr. Üyesi,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems;Privacy;Data Mining
+Prof. Dr. Haluk Gümüşkaya,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Engineering;Parallel Computing;Distributed Systems
+Doç. Dr. Tolga Ayav,Doç. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Testing;Formal Methods;Embedded Systems
+Dr. Öğr. Üyesi Nesli Erdoğmuş,Dr. Öğr. Üyesi,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Biometrics
+Prof. Dr. Hasan Dağ,Prof. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Big Data;Data Science;Cloud Computing
+Doç. Dr. Taner Arsan,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
+Dr. Öğr. Üyesi Tamer Dağ,Dr. Öğr. Üyesi,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks;Telecommunications;Computer Networks
+Prof. Dr. Reha Civanlar,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Processing;Computer Networks;Multimedia Systems
+Prof. Dr. H. Fatih Uğurdağ,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,VLSI Design;Computer Architecture;Embedded Systems
+Doç. Dr. Furkan Kıraç,Doç. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Computer Vision;Robotics
+Prof. Dr. Şebnem Baydere,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Internet of Things
+Doç. Dr. Ender Özcan,Doç. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Metaheuristics;Artificial Intelligence;Scheduling Algorithms
+Dr. Öğr. Üyesi Onur Demir,Dr. Öğr. Üyesi,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Hardware Security;Cloud Computing
+Prof. Dr. Adem Karahoca,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Software Engineering;Artificial Intelligence
+Doç. Dr. Tufan Kumbasar,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic;Control Systems;Robotics
+Dr. Öğr. Üyesi Fatih Kahraman,Dr. Öğr. Üyesi,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Biometrics;Machine Learning
+Prof. Dr. Dursun Ekmekçi,Prof. Dr.,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Software Engineering;Database Systems;Computer Networks
+Doç. Dr. Zeki Özen,Doç. Dr.,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Cyber Security;Cryptography;Network Security
+Dr. Öğr. Üyesi Muhammed Ali Aydın,Dr. Öğr. Üyesi,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Blockchain
+Prof. Dr. Gıyasettin Özcan,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Machine Learning;Deep Learning
+Doç. Dr. Berk Zümray,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Cloud Computing
+Dr. Öğr. Üyesi M. Fatih Talu,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;Biometrics
+Prof. Dr. Sezai Tokat,Prof. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Control Systems;Artificial Intelligence;Neural Networks
+Doç. Dr. Serdar Solak,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Image Processing;Data Mining
+Dr. Öğr. Üyesi Arda Yılmaz,Dr. Öğr. Üyesi,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Robotics;Embedded Systems;Computer Vision
+Prof. Dr. Fatih Başçiftçi,Prof. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Microprocessors;Robotics
+Doç. Dr. Şakir Taşdemir,Doç. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Expert Systems;Image Processing
+Dr. Öğr. Üyesi Murat Köseoğlu,Dr. Öğr. Üyesi,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Software Engineering
+Prof. Dr. Asaf Varol,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Digital Forensics;Software Engineering
+Prof. Dr. Sengül Doğan,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Bioinformatics;Signal Processing
+Doç. Dr. Türker Tuncer,Doç. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Cryptography;Information Security;Deep Learning
+Prof. Dr. Bülent Çavuşoğlu,Prof. Dr.,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Parallel Computing;VLSI Design
+Doç. Dr. Cahit Karakuş,Doç. Dr.,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
+Dr. Öğr. Üyesi Kenan Karagöz,Dr. Öğr. Üyesi,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Data Mining;Natural Language Processing
