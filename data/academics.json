@@ -1,0 +1,1162 @@
+[
+  {
+    "name": "Prof. Dr. Ahmet Kaya",
+    "title": "Prof. Dr.",
+    "university": "Bursa Teknik Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Selin Doğan",
+    "title": "Doç. Dr.",
+    "university": "Bursa Teknik Üniversitesi",
+    "topics": [
+      "Natural Language Processing",
+      "Machine Learning",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Mehmet Şen",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Bursa Teknik Üniversitesi",
+    "topics": [
+      "Cyber Security",
+      "Cryptography",
+      "Computer Networks"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Emre Öztürk",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Bursa Teknik Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Embedded Systems",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Ayşe Gündüz",
+    "title": "Doç. Dr.",
+    "university": "Bursa Teknik Üniversitesi",
+    "topics": [
+      "Software Engineering",
+      "Cloud Computing",
+      "Distributed Systems"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Halil Altun",
+    "title": "Prof. Dr.",
+    "university": "Orta Doğu Teknik Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Computer Vision",
+      "Robotics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Pınar Karagöz",
+    "title": "Prof. Dr.",
+    "university": "Orta Doğu Teknik Üniversitesi",
+    "topics": [
+      "Data Mining",
+      "Machine Learning",
+      "Database Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Sinan Kalkan",
+    "title": "Doç. Dr.",
+    "university": "Orta Doğu Teknik Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Computer Vision",
+      "Cognitive Systems"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Pelin Angın",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Orta Doğu Teknik Üniversitesi",
+    "topics": [
+      "Cloud Computing",
+      "Cyber Security",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Zehra Çataltepe",
+    "title": "Prof. Dr.",
+    "university": "İstanbul Teknik Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Bioinformatics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Berk Canberk",
+    "title": "Prof. Dr.",
+    "university": "İstanbul Teknik Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Internet of Things",
+      "Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Gökhan İnce",
+    "title": "Doç. Dr.",
+    "university": "İstanbul Teknik Üniversitesi",
+    "topics": [
+      "Human-Computer Interaction",
+      "Robotics",
+      "Computer Graphics"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Yusuf Yaslan",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "İstanbul Teknik Üniversitesi",
+    "topics": [
+      "Data Mining",
+      "Deep Learning",
+      "Signal Processing"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Cem Ersoy",
+    "title": "Prof. Dr.",
+    "university": "Boğaziçi Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Wireless Sensor Networks",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Lale Akarun",
+    "title": "Prof. Dr.",
+    "university": "Boğaziçi Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Human-Computer Interaction",
+      "Image Processing"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Suzan Üsküdarlı",
+    "title": "Doç. Dr.",
+    "university": "Boğaziçi Üniversitesi",
+    "topics": [
+      "Software Engineering",
+      "Social Network Analysis",
+      "Semantic Web"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Arzucan Özgür",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Boğaziçi Üniversitesi",
+    "topics": [
+      "Natural Language Processing",
+      "Bioinformatics",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Nizamettin Aydın",
+    "title": "Prof. Dr.",
+    "university": "Yıldız Teknik Üniversitesi",
+    "topics": [
+      "Bioinformatics",
+      "Signal Processing",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Banu Diri",
+    "title": "Prof. Dr.",
+    "university": "Yıldız Teknik Üniversitesi",
+    "topics": [
+      "Natural Language Processing",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Mehmet Fatih Amasyalı",
+    "title": "Doç. Dr.",
+    "university": "Yıldız Teknik Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Sırma Yavuz",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Yıldız Teknik Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Artificial Intelligence",
+      "Embedded Systems"
+    ]
+  },
+  {
+    "name": "Prof. Dr. İlyas Çiçekli",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe Üniversitesi",
+    "topics": [
+      "Natural Language Processing",
+      "Information Retrieval",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Erkut Erdem",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Deep Learning",
+      "Image Processing"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Aykut Erdem",
+    "title": "Doç. Dr.",
+    "university": "Hacettepe Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Machine Learning",
+      "Computer Graphics"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Adnan Özsoy",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Hacettepe Üniversitesi",
+    "topics": [
+      "Parallel Computing",
+      "Cloud Computing",
+      "High Performance Computing"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Özgür Ulusoy",
+    "title": "Prof. Dr.",
+    "university": "Bilkent Üniversitesi",
+    "topics": [
+      "Database Systems",
+      "Information Retrieval",
+      "Big Data"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Cevdet Aykanat",
+    "title": "Prof. Dr.",
+    "university": "Bilkent Üniversitesi",
+    "topics": [
+      "Parallel Computing",
+      "High Performance Computing",
+      "Graph Algorithms"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Çiğdem Gündüz Demir",
+    "title": "Doç. Dr.",
+    "university": "Bilkent Üniversitesi",
+    "topics": [
+      "Bioinformatics",
+      "Medical Image Processing",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Hamdi Dibeklioğlu",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Bilkent Üniversitesi",
+    "topics": [
+      "Human-Computer Interaction",
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Deniz Yuret",
+    "title": "Prof. Dr.",
+    "university": "Koç Üniversitesi",
+    "topics": [
+      "Natural Language Processing",
+      "Deep Learning",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Attila Gürsoy",
+    "title": "Prof. Dr.",
+    "university": "Koç Üniversitesi",
+    "topics": [
+      "Bioinformatics",
+      "Parallel Computing",
+      "Computational Biology"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Didem Gözüpek",
+    "title": "Doç. Dr.",
+    "university": "Koç Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Graph Algorithms",
+      "Wireless Communications"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Fatma Güney",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Koç Üniversitesi",
+    "topics": [
+      "Autonomous Vehicles",
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Berrin Yanıkoğlu",
+    "title": "Prof. Dr.",
+    "university": "Sabancı Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Machine Learning",
+      "Pattern Recognition"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Erkay Savaş",
+    "title": "Prof. Dr.",
+    "university": "Sabancı Üniversitesi",
+    "topics": [
+      "Cryptography",
+      "Cyber Security",
+      "Embedded Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Kamer Kaya",
+    "title": "Doç. Dr.",
+    "university": "Sabancı Üniversitesi",
+    "topics": [
+      "High Performance Computing",
+      "Graph Algorithms",
+      "Parallel Computing"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Öznur Özkasap",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Sabancı Üniversitesi",
+    "topics": [
+      "Distributed Systems",
+      "Cloud Computing",
+      "Peer-to-Peer Networks"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Yusuf Sinan Akgül",
+    "title": "Prof. Dr.",
+    "university": "Gebze Teknik Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Human-Computer Interaction",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Erkan Zergeroğlu",
+    "title": "Prof. Dr.",
+    "university": "Gebze Teknik Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Control Systems",
+      "Embedded Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Alp Arslan Bayrakçı",
+    "title": "Doç. Dr.",
+    "university": "Gebze Teknik Üniversitesi",
+    "topics": [
+      "Computer Architecture",
+      "Embedded Systems",
+      "Hardware Security"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Hasari Çelebi",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Gebze Teknik Üniversitesi",
+    "topics": [
+      "Wireless Communications",
+      "Computer Networks",
+      "Cognitive Radio"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Aylin Kantarcı",
+    "title": "Prof. Dr.",
+    "university": "Ege Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cloud Computing",
+      "Distributed Systems"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Rıza Cenk Erdur",
+    "title": "Prof. Dr.",
+    "university": "Ege Üniversitesi",
+    "topics": [
+      "Semantic Web",
+      "Software Engineering",
+      "Multi-Agent Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Murat Osman Ünalır",
+    "title": "Doç. Dr.",
+    "university": "Ege Üniversitesi",
+    "topics": [
+      "Software Engineering",
+      "Artificial Intelligence",
+      "Formal Methods"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Alp Kut",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylül Üniversitesi",
+    "topics": [
+      "Database Systems",
+      "Data Mining",
+      "Information Retrieval"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Adil Alpkoçak",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylül Üniversitesi",
+    "topics": [
+      "Information Retrieval",
+      "Multimedia Systems",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Derya Birant",
+    "title": "Doç. Dr.",
+    "university": "Dokuz Eylül Üniversitesi",
+    "topics": [
+      "Data Mining",
+      "Machine Learning",
+      "Big Data"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Şeref Sağıroğlu",
+    "title": "Prof. Dr.",
+    "university": "Gazi Üniversitesi",
+    "topics": [
+      "Cyber Security",
+      "Big Data",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Prof. Dr. M. Ali Akcayol",
+    "title": "Prof. Dr.",
+    "university": "Gazi Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Computer Networks"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Uraz Yavanboğlu",
+    "title": "Doç. Dr.",
+    "university": "Gazi Üniversitesi",
+    "topics": [
+      "Semantic Web",
+      "Artificial Intelligence",
+      "Data Science"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Haluk Rahmi Topçuoğlu",
+    "title": "Prof. Dr.",
+    "university": "Marmara Üniversitesi",
+    "topics": [
+      "Parallel Computing",
+      "Evolutionary Algorithms",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Ömer Korçak",
+    "title": "Prof. Dr.",
+    "university": "Marmara Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Internet of Things",
+      "Distributed Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Ali Haydar Özer",
+    "title": "Doç. Dr.",
+    "university": "Marmara Üniversitesi",
+    "topics": [
+      "Bioinformatics",
+      "Data Mining",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Refik Samet",
+    "title": "Prof. Dr.",
+    "university": "Ankara Üniversitesi",
+    "topics": [
+      "Computer Graphics",
+      "Image Processing",
+      "Cyber Security"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Erdoğan Doğdu",
+    "title": "Doç. Dr.",
+    "university": "Ankara Üniversitesi",
+    "topics": [
+      "Big Data",
+      "Database Systems",
+      "Data Science"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Derya Yiltas",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Ankara Üniversitesi",
+    "topics": [
+      "Software Engineering",
+      "Cloud Computing",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Oğuz Ergin",
+    "title": "Prof. Dr.",
+    "university": "TOBB ETÜ",
+    "topics": [
+      "Computer Architecture",
+      "Embedded Systems",
+      "Hardware Security"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Alper Özpınar",
+    "title": "Doç. Dr.",
+    "university": "TOBB ETÜ",
+    "topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Berkay Aydin",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "TOBB ETÜ",
+    "topics": [
+      "Big Data",
+      "Spatial Data Analysis",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Uğur Erkan",
+    "title": "Prof. Dr.",
+    "university": "Çukurova Üniversitesi",
+    "topics": [
+      "Image Processing",
+      "Cyber Security",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Mustafa Uçar",
+    "title": "Doç. Dr.",
+    "university": "Çukurova Üniversitesi",
+    "topics": [
+      "Embedded Systems",
+      "Robotics",
+      "Computer Networks"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Zekeriya Tüfekci",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Çukurova Üniversitesi",
+    "topics": [
+      "Speech Processing",
+      "Natural Language Processing",
+      "Pattern Recognition"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Vasif Nabiyev",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Teknik Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Algorithms",
+      "Computer Graphics"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Tuğrul Çavdar",
+    "title": "Doç. Dr.",
+    "university": "Karadeniz Teknik Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Wireless Sensor Networks",
+      "Cyber Security"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Bekir Dizdaroğlu",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Karadeniz Teknik Üniversitesi",
+    "topics": [
+      "Image Processing",
+      "Machine Learning",
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Derviş Karaboğa",
+    "title": "Prof. Dr.",
+    "university": "Erciyes Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Swarm Intelligence",
+      "Optimization"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Celal Öztürk",
+    "title": "Prof. Dr.",
+    "university": "Erciyes Üniversitesi",
+    "topics": [
+      "Swarm Intelligence",
+      "Artificial Intelligence",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Alper Baştürk",
+    "title": "Doç. Dr.",
+    "university": "Erciyes Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Image Processing",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Ümit Deniz Uluşar",
+    "title": "Prof. Dr.",
+    "university": "Akdeniz Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Signal Processing",
+      "Bioinformatics"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Melike Şah",
+    "title": "Doç. Dr.",
+    "university": "Akdeniz Üniversitesi",
+    "topics": [
+      "Semantic Web",
+      "Artificial Intelligence",
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Fatih Tosun",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Akdeniz Üniversitesi",
+    "topics": [
+      "Cyber Security",
+      "Computer Networks",
+      "Cryptography"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Nejat Yumuşak",
+    "title": "Prof. Dr.",
+    "university": "Sakarya Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Fuzzy Logic",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Ahmet Zengin",
+    "title": "Prof. Dr.",
+    "university": "Sakarya Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Devrim Akgün",
+    "title": "Doç. Dr.",
+    "university": "Sakarya Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Signal Processing"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Yaşar Becerikli",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Artificial Intelligence",
+      "Neural Networks"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Kerem Küçük",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli Üniversitesi",
+    "topics": [
+      "Internet of Things",
+      "Wireless Sensor Networks",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Suhap Şahin",
+    "title": "Doç. Dr.",
+    "university": "Kocaeli Üniversitesi",
+    "topics": [
+      "Embedded Systems",
+      "Computer Architecture",
+      "Robotics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Kadir Kılıç",
+    "title": "Prof. Dr.",
+    "university": "Eskişehir Osmangazi Üniversitesi",
+    "topics": [
+      "Decision Support Systems",
+      "Data Mining",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Kemal Özkan",
+    "title": "Doç. Dr.",
+    "university": "Eskişehir Osmangazi Üniversitesi",
+    "topics": [
+      "Image Processing",
+      "Computer Vision",
+      "Pattern Recognition"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Metin Özkan",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Eskişehir Osmangazi Üniversitesi",
+    "topics": [
+      "Software Engineering",
+      "Web Technologies",
+      "Database Systems"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Alper Bilge",
+    "title": "Prof. Dr.",
+    "university": "Anadolu Üniversitesi",
+    "topics": [
+      "Recommender Systems",
+      "Data Mining",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Serkan Günal",
+    "title": "Doç. Dr.",
+    "university": "Anadolu Üniversitesi",
+    "topics": [
+      "Pattern Recognition",
+      "Machine Learning",
+      "Biometrics"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Cihan Kaleli",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Anadolu Üniversitesi",
+    "topics": [
+      "Recommender Systems",
+      "Privacy",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Haluk Gümüşkaya",
+    "title": "Prof. Dr.",
+    "university": "İzmir Yüksek Teknoloji Enstitüsü",
+    "topics": [
+      "Software Engineering",
+      "Parallel Computing",
+      "Distributed Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Tolga Ayav",
+    "title": "Doç. Dr.",
+    "university": "İzmir Yüksek Teknoloji Enstitüsü",
+    "topics": [
+      "Software Testing",
+      "Formal Methods",
+      "Embedded Systems"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Nesli Erdoğmuş",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "İzmir Yüksek Teknoloji Enstitüsü",
+    "topics": [
+      "Computer Vision",
+      "Machine Learning",
+      "Biometrics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Hasan Dağ",
+    "title": "Prof. Dr.",
+    "university": "Kadir Has Üniversitesi",
+    "topics": [
+      "Big Data",
+      "Data Science",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Taner Arsan",
+    "title": "Doç. Dr.",
+    "university": "Kadir Has Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Tamer Dağ",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Kadir Has Üniversitesi",
+    "topics": [
+      "Wireless Networks",
+      "Telecommunications",
+      "Computer Networks"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Reha Civanlar",
+    "title": "Prof. Dr.",
+    "university": "Özyeğin Üniversitesi",
+    "topics": [
+      "Video Processing",
+      "Computer Networks",
+      "Multimedia Systems"
+    ]
+  },
+  {
+    "name": "Prof. Dr. H. Fatih Uğurdağ",
+    "title": "Prof. Dr.",
+    "university": "Özyeğin Üniversitesi",
+    "topics": [
+      "VLSI Design",
+      "Computer Architecture",
+      "Embedded Systems"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Furkan Kıraç",
+    "title": "Doç. Dr.",
+    "university": "Özyeğin Üniversitesi",
+    "topics": [
+      "Deep Learning",
+      "Computer Vision",
+      "Robotics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Şebnem Baydere",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Wireless Sensor Networks",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Ender Özcan",
+    "title": "Doç. Dr.",
+    "university": "Yeditepe Üniversitesi",
+    "topics": [
+      "Metaheuristics",
+      "Artificial Intelligence",
+      "Scheduling Algorithms"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Onur Demir",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Yeditepe Üniversitesi",
+    "topics": [
+      "Computer Architecture",
+      "Hardware Security",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Adem Karahoca",
+    "title": "Prof. Dr.",
+    "university": "Bahçeşehir Üniversitesi",
+    "topics": [
+      "Data Mining",
+      "Software Engineering",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Tufan Kumbasar",
+    "title": "Doç. Dr.",
+    "university": "Bahçeşehir Üniversitesi",
+    "topics": [
+      "Fuzzy Logic",
+      "Control Systems",
+      "Robotics"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Fatih Kahraman",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Bahçeşehir Üniversitesi",
+    "topics": [
+      "Computer Vision",
+      "Biometrics",
+      "Machine Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Dursun Ekmekçi",
+    "title": "Prof. Dr.",
+    "university": "İstanbul Üniversitesi-Cerrahpaşa",
+    "topics": [
+      "Software Engineering",
+      "Database Systems",
+      "Computer Networks"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Zeki Özen",
+    "title": "Doç. Dr.",
+    "university": "İstanbul Üniversitesi-Cerrahpaşa",
+    "topics": [
+      "Cyber Security",
+      "Cryptography",
+      "Network Security"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Muhammed Ali Aydın",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "İstanbul Üniversitesi-Cerrahpaşa",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Blockchain"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Gıyasettin Özcan",
+    "title": "Prof. Dr.",
+    "university": "Bursa Uludağ Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Berk Zümray",
+    "title": "Doç. Dr.",
+    "university": "Bursa Uludağ Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi M. Fatih Talu",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Bursa Uludağ Üniversitesi",
+    "topics": [
+      "Image Processing",
+      "Computer Vision",
+      "Biometrics"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Sezai Tokat",
+    "title": "Prof. Dr.",
+    "university": "Pamukkale Üniversitesi",
+    "topics": [
+      "Control Systems",
+      "Artificial Intelligence",
+      "Neural Networks"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Serdar Solak",
+    "title": "Doç. Dr.",
+    "university": "Pamukkale Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Image Processing",
+      "Data Mining"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Arda Yılmaz",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Pamukkale Üniversitesi",
+    "topics": [
+      "Robotics",
+      "Embedded Systems",
+      "Computer Vision"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Fatih Başçiftçi",
+    "title": "Prof. Dr.",
+    "university": "Selçuk Üniversitesi",
+    "topics": [
+      "Embedded Systems",
+      "Microprocessors",
+      "Robotics"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Şakir Taşdemir",
+    "title": "Doç. Dr.",
+    "university": "Selçuk Üniversitesi",
+    "topics": [
+      "Artificial Intelligence",
+      "Expert Systems",
+      "Image Processing"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Murat Köseoğlu",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Selçuk Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Software Engineering"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Asaf Varol",
+    "title": "Prof. Dr.",
+    "university": "Fırat Üniversitesi",
+    "topics": [
+      "Cyber Security",
+      "Digital Forensics",
+      "Software Engineering"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Sengül Doğan",
+    "title": "Prof. Dr.",
+    "university": "Fırat Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Bioinformatics",
+      "Signal Processing"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Türker Tuncer",
+    "title": "Doç. Dr.",
+    "university": "Fırat Üniversitesi",
+    "topics": [
+      "Cryptography",
+      "Information Security",
+      "Deep Learning"
+    ]
+  },
+  {
+    "name": "Prof. Dr. Bülent Çavuşoğlu",
+    "title": "Prof. Dr.",
+    "university": "Atatürk Üniversitesi",
+    "topics": [
+      "Computer Architecture",
+      "Parallel Computing",
+      "VLSI Design"
+    ]
+  },
+  {
+    "name": "Doç. Dr. Cahit Karakuş",
+    "title": "Doç. Dr.",
+    "university": "Atatürk Üniversitesi",
+    "topics": [
+      "Computer Networks",
+      "Cyber Security",
+      "Internet of Things"
+    ]
+  },
+  {
+    "name": "Dr. Öğr. Üyesi Kenan Karagöz",
+    "title": "Dr. Öğr. Üyesi",
+    "university": "Atatürk Üniversitesi",
+    "topics": [
+      "Machine Learning",
+      "Data Mining",
+      "Natural Language Processing"
+    ]
+  }
+]
