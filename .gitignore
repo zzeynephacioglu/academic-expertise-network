@@ -1,0 +1,10 @@
+# Python derleme önbellekleri (GitHub'a asla yüklenmez)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac sistem dosyaları
+.DS_Store
+
+# Deneme/geçici dosyalar
+data/academics_deneme.json
