@@ -103,7 +103,7 @@ def unvan_cikar(yazar: dict) -> str:
         return "Doç. Dr."
     return "Dr."
 
-#CS dışı alanlar
+#CS ile ilgili olmayan alanlar(konu basliklari icin)
 ELENECEK = {
     "computer science", "mathematics", "engineering",
     "physics", "psychology", "philosophy", "geography"
@@ -136,7 +136,7 @@ def gercek_kurum_uyesi_mi(yazar: dict, kurum_id: str) -> bool:
                 return True
     return False
 
-#CS disi alanlari belirtir
+#CS disi alanlari belirtir(akademisyenler icin)
 CS_DISI_KELIMELER = {
     "education", "educational", "e-learning", "online learning", "tutoring",
     "pedagogy", "classroom", "teaching", "psychiatry", "psychology",
@@ -194,7 +194,7 @@ def openalex_veri_cek():
     tum_akademisyenler = []
 
     url = "https://api.openalex.org/authors"
-    headers = {
+    headers = { #istek kimliklendirme
         "User-Agent": "BTU-Akademik-Graf/1.0 (mailto:23360859087@btu.edu.tr)"
     }
 

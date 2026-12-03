@@ -42,8 +42,8 @@ def konu_bul(hoca_adi):
     if API_KEY: #API key varsa ekler
         params["api_key"] = API_KEY
 
-    try:
-        response = requests.get(
+    try: 
+        response = requests.get( #openalex uzerinden hoca arama
             URL,
             params=params,
             headers=HEADERS,
@@ -53,19 +53,19 @@ def konu_bul(hoca_adi):
         # Istek sinirina ulasilmasi durumunda
         if response.status_code == 429:
             print("Istek sinirina ulasildi. 60 saniye bekleniyor.")
-            time.sleep(60)
+            time.sleep(60) #60 saniye bekle
 
-            response = requests.get(
+            response = requests.get( #tekrar istek atar
                 URL,
                 params=params,
                 headers=HEADERS,
                 timeout=30
             )
 
-        response.raise_for_status()
+        response.raise_for_status() #hatali istek olursa hata verir
 
-        veriler = response.json()
-        sonuclar = veriler.get("results", [])
+        veriler = response.json() #json formatina cevirme
+        sonuclar = veriler.get("results", []) #sonuclari alir
 
         # Hoca bulunamazsa bos liste dondur
         if not sonuclar:

@@ -10,7 +10,7 @@ from selenium.webdriver.support import expected_conditions as EC
 import re
 from selenium.webdriver.chrome.options import Options
 
-# Tarayıcı gibi görünmek için header (bazı siteler bot isteği reddeder)
+# Tarayici gibi gorunmek icin header (bazı siteler bot istegi reddeder)
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
                   "AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -24,17 +24,19 @@ UNVAN_HARITASI = {
     "Doktor": "Dr.",
 }
 
+#unvanlarin normalizasyonu icin 
 def unvan_temizle(ham_unvan: str) -> str:
     """
     'Dr. (Softtech)' -> 'Dr.'
     '(Eteration)'    -> 'Dr.'
     'Profesör'       -> 'Prof. Dr.'
     """
-    temiz = re.sub(r"\(.*?\)", "", ham_unvan or "").strip()
-    temiz = " ".join(temiz.split())  # çift boşluk ve \xa0 temizle
+    temiz = re.sub(r"\(.*?\)", "", ham_unvan or "").strip() #gereksiz parantez ici temizlemek icin
+    temiz = " ".join(temiz.split())  # cift boşluk ve \xa0 temizle
     temiz = UNVAN_HARITASI.get(temiz, temiz)
     return temiz if temiz else "Dr."
 
+#unvan ve isim ayiklama fonksiyonu
 def unvan_ve_isim_ayir(tam_metin: str):
     """
     'Prof. Dr. Ahmet Oğuz Akyüz' -> ('Prof. Dr.', 'Ahmet Oğuz Akyüz')
@@ -53,30 +55,31 @@ def unvan_ve_isim_ayir(tam_metin: str):
         "Öğr. Gör.",
         "Dr.",
     ]
-    for unvan in unvanlar:
-        if metin.startswith(unvan):
+    for unvan in unvanlar: #unvanlari kontrol etmek icin
+        if metin.startswith(unvan): 
             isim = metin[len(unvan):].strip()
             return unvan, isim
     return "Dr.", metin
-#odtu
+
+#BeautifulSoup ile ODTU web sitesinden veri cekme
 def odtu_scrape() -> list:
     print(" -> ODTÜ taranıyor...")
     url = "https://ceng.metu.edu.tr/tr/ogretim-uyeleri-ve-gorevlileri"
     hocalar = []
 
     try:
-        cevap = requests.get(url, headers=HEADERS, timeout=45)
-        if cevap.status_code != 200:
+        cevap = requests.get(url, headers=HEADERS, timeout=45) #siteden web sayfasi verilerini ceker
+        if cevap.status_code != 200: #veri gelmezse hata verir
             print(f"    [!] ODTÜ: Sayfa açılamadı (HTTP {cevap.status_code})")
             return []
 
-        soup = BeautifulSoup(cevap.text, "html.parser")
+        soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
 
-        # Her kişi kartı: <div class="col col-md-4">
+        # Her kisi kartı: <div class="col col-md-4">
         kartlar = soup.find_all("div", class_="col col-md-4")
 
         for kart in kartlar:
-            # İsim + unvan: <h5> tagı içinde
+            # Isim + unvan: <h5> tagı içinde
             h5 = kart.find("h5")
             if not h5:
                 continue
@@ -87,6 +90,7 @@ def odtu_scrape() -> list:
 
             unvan, isim = unvan_ve_isim_ayir(tam_metin)
 
+            #gelen verileri liste icine ekler
             hocalar.append({
                 "name": isim,
                 "title": unvan,
@@ -103,7 +107,7 @@ def odtu_scrape() -> list:
     time.sleep(1)
     return hocalar
 
-#itu
+#Selenium ile ITU web sitesinden veri cekme
 def itu_scrape() -> list:
     print(" -> İTÜ taranıyor (Selenium ile)...")
     url = "https://bm.itu.edu.tr/personel/ogretim-uyeleri"
@@ -113,31 +117,31 @@ def itu_scrape() -> list:
     try:
         options = Options()
         options.add_argument("--headless=new")  # Pencere açmadan arka planda çalışır
-        driver = webdriver.Chrome(options=options)
-        driver.get(url)
+        driver = webdriver.Chrome(options=options) #chrome acilmasini saglar
+        driver.get(url) #url'ye gider
 
         # JavaScript'in "arastirmaci" kartlarını yüklemesini bekle (en fazla 30 sn)
         WebDriverWait(driver, 30).until(
             EC.presence_of_element_located((By.CLASS_NAME, "arastirmaci"))
         )
 
-        soup = BeautifulSoup(driver.page_source, "html.parser")
-        kartlar = soup.find_all("div", class_="arastirmaci")
+        soup = BeautifulSoup(driver.page_source, "html.parser") #html yapisini okur
+        kartlar = soup.find_all("div", class_="arastirmaci") #arastirmaci sinifina sahip div etiketlerini bulur
 
         for kart in kartlar:
-            unvan_el = kart.find("span", class_="title")
-            isim_el = kart.find("span", class_="name")
+            unvan_el = kart.find("span", class_="title") #unvan sinifina sahip span etiketlerini bulur
+            isim_el = kart.find("span", class_="name") #isim sinifina sahip span etiketlerini bulur
             if not isim_el:
                 continue
 
-            # Araştırma alanları <div style="height: 110px;"> içindeki <p> etiketinde
+            # Arastirma alanlari <div style="height: 110px;"> içindeki <p> etiketinde
             konular = []
             alan_div = kart.find("div", style=lambda s: s and "110px" in s)
             if alan_div:
-                p_el = alan_div.find("p")
+                p_el = alan_div.find("p") #p etiketlerini bulur
                 if p_el:
                     metin = p_el.get_text(" ", strip=True)
-                    # Hem virgül (,) hem noktalı virgül (;) ile böl
+                    # Hem virgul (,) hem noktali virgul (;) ile bol
                     konular = [k.strip() for k in re.split(r"[,;]", metin) if k.strip()]
 
             hocalar.append({
@@ -159,67 +163,67 @@ def itu_scrape() -> list:
 
     return hocalar
 
-#bogazici
+#BeautifulSoup ile Bogazici web sitesinden veri cekme
 def bogazici_scrape() -> list:
     print(" -> Boğaziçi taranıyor...")
     url = "https://cmpe.bogazici.edu.tr/tr/people/faculty/" 
     hocalar = []
 
-    cevap = requests.get(url, headers=HEADERS, timeout=15)
-    soup = BeautifulSoup(cevap.text, "html.parser")
+    cevap = requests.get(url, headers=HEADERS, timeout=15) #web sayfasindan verileri ceker
+    soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
 
-    kartlar = soup.find_all("div", class_="boun-person")
+    kartlar = soup.find_all("div", class_="boun-person") #boun-person sinifina sahip div etiketlerini bulur
     for kart in kartlar:
-        isim_el = kart.find("p", class_="boun-person-name")
-        unvan_el = kart.find("p", class_="boun-person-role")
+        isim_el = kart.find("p", class_="boun-person-name") #isim sinifina sahip p etiketlerini bulur
+        unvan_el = kart.find("p", class_="boun-person-role") #unvan sinifina sahip p etiketlerini bulur
         if not isim_el:
             continue
 
-        ham_unvan = unvan_el.get_text(strip=True) if unvan_el else ""
-        unvan = unvan_temizle(ham_unvan)
+        ham_unvan = unvan_el.get_text(strip=True) if unvan_el else "" #unvan yoksa bos string atar
+        unvan = unvan_temizle(ham_unvan) #unvan_temizle fonksionu ile unvanlari duzeltir
 
         hocalar.append({
-            "name": isim_el.get_text(strip=True),
+            "name": isim_el.get_text(strip=True), #isim sinifina sahip p etiketlerini bulur
             "title": unvan,
             "university": "Bogazici University",
             "department": "Bilgisayar Mühendisliği",
-            "topics": []
+            "topics": [] #konular web sayfasinda yoksa birak
         })
     print(f"    [✓] Boğaziçi: {len(hocalar)} akademisyen bulundu")
     return hocalar
 
-#btu
+#BeautifulSoup ile BTU web sitesinden veri cekme
 def btu_scrape() -> list:
     print(" -> BTÜ taranıyor...")
     url = "https://mdbf.btu.edu.tr/tr/bilgisayar/sayfa/akademikkadro"
     hocalar = []
 
     try:
-        cevap = requests.get(url, headers=HEADERS, timeout=45)
-        if cevap.status_code != 200:
+        cevap = requests.get(url, headers=HEADERS, timeout=45) #web sayfasindan verileri ceker
+        if cevap.status_code != 200: #veri gelmezse hata verir
             print(f"    [!] BTÜ: Sayfa açılamadı (HTTP {cevap.status_code})")
             return []
 
-        soup = BeautifulSoup(cevap.text, "html.parser")
+        soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
 
-        # Her hoca bir <div class="row"> içinde ve sayfam.btu.edu.tr linki taşıyor
-        for link in soup.find_all("a", href=True):
-            if "sayfam.btu.edu.tr" not in link["href"]:
+        # Her hoca bir <div class="row"> icinde ve sayfam.btu.edu.tr linki tasıyor
+        for link in soup.find_all("a", href=True): #a etiketlerini bulur
+            if "sayfam.btu.edu.tr" not in link["href"]: #sayfam.btu.edu.tr icermeyen linkleri atlar
                 continue
 
-            tam_metin = link.get_text(" ", strip=True)
-            unvan, isim = unvan_ve_isim_ayir(tam_metin)
+            tam_metin = link.get_text(" ", strip=True) #link icindeki metinleri ceker
+            unvan, isim = unvan_ve_isim_ayir(tam_metin) #unvan ve isim ayirir
 
-            # Araştırma alanları aynı satırdaki <div class="col-md-4"> içindeki <small> etiketlerinde
+            # Arastirma alanlari ayni satirdaki <div class="col-md-4"> icindeki <small> etiketlerinde
             konular = []
-            satir = link.find_parent("div", class_="row")
+            satir = link.find_parent("div", class_="row") #satir sinifina sahip div etiketlerini bulur
             if satir:
-                alan_kutusu = satir.find("div", class_="col-md-4")
+                alan_kutusu = satir.find("div", class_="col-md-4") #col-md sinifina ait div etiketlerini bulur
                 if alan_kutusu:
                     konular = [
-                        s.get_text(strip=True)
-                        for s in alan_kutusu.find_all("small")
-                        if s.get_text(strip=True)
+                        s.get_text(strip=True) #small etiket icindeki metinleri ceker
+                        for s in alan_kutusu.find_all("small") #small etiketlerini bulur
+                        if s.get_text(strip=True) #metin varsa konular listesine ekler
                     ]
 
             hocalar.append({
@@ -238,29 +242,29 @@ def btu_scrape() -> list:
     time.sleep(1)
     return hocalar
 
-#uludag
+#BeautifulSoup ile Uludag web sitesinden veri cekme
 def uludag_scrape() -> list:
     print(" -> Bursa Uludağ taranıyor...")
     url = "https://uludag.edu.tr/bm/akademik-kadro-10087"
     hocalar = []
 
     try:
-        cevap = requests.get(url, headers=HEADERS, timeout=60)
-        if cevap.status_code != 200:
+        cevap = requests.get(url, headers=HEADERS, timeout=60) #web sayfasindan verileri ceker
+        if cevap.status_code != 200: #veri gelmezse hata verir
             print(f"    [!] Uludağ: Sayfa açılamadı (HTTP {cevap.status_code})")
             return []
 
-        soup = BeautifulSoup(cevap.text, "html.parser")
+        soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
 
-        # İsimler inline style içinde: font-size:18px ve font-weight:bold
+        # Isimler inline style icinde: font-size:18px ve font-weight:bold
         isim_kutulari = soup.find_all(
             "div",
-            style=lambda s: s and "font-size:18px" in s and "font-weight:bold" in s
+            style=lambda s: s and "font-size:18px" in s and "font-weight:bold" in s #style icindeki metinleri ceker
         )
 
-        for kutu in isim_kutulari:
-            tam_metin = kutu.get_text(" ", strip=True)
-            if not tam_metin:
+        for kutu in isim_kutulari: #isim kutularini bulur
+            tam_metin = kutu.get_text(" ", strip=True) #isim kutusu icindeki metinleri ceker
+            if not tam_metin: #metin yoksa bos string atar
                 continue
 
             unvan, isim = unvan_ve_isim_ayir(tam_metin)
@@ -281,27 +285,27 @@ def uludag_scrape() -> list:
     time.sleep(1)
     return hocalar
 
-#marmara 
+#BeautifulSoup ile Marmara web sitesinden veri cekme
 def marmara_scrape() -> list:
     print(" -> Marmara taranıyor...")
     url = "https://eng.marmara.edu.tr/akademik/akademik-kadro/ogretim-uyeleri"
     hocalar = []
 
     try:
-        cevap = requests.get(url, headers=HEADERS, timeout=60)
-        if cevap.status_code != 200:
+        cevap = requests.get(url, headers=HEADERS, timeout=60) #web sayfasindan verileri ceker
+        if cevap.status_code != 200: #veri gelmezse hata verir
             print(f"    [!] Marmara: Sayfa açılamadı (HTTP {cevap.status_code})")
             return []
 
-        soup = BeautifulSoup(cevap.text, "html.parser")
+        soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
 
-        for tr in soup.find_all("tr"):
-            tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-            # Sadece son sütununda "Bilgisayar Mühendisliği" geçen satırları al
-            if len(tds) < 2 or "Bilgisayar Mühendisliği" not in tds[-1]:
+        for tr in soup.find_all("tr"): #tr etiketlerini bulur
+            tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")] #td etiketlerini bulur
+            # Sadece son sutununda "Bilgisayar Mühendisliği" geçen satırları al
+            if len(tds) < 2 or "Bilgisayar Mühendisliği" not in tds[-1]: #td sayisi 2 den azsa veya "Bilgisayar Mühendisliği" icermiyorsa atlar
                 continue
 
-            # "Soyad, Ad" formatını "Ad Soyad" yap
+            # "Soyad, Ad" formatini "Ad Soyad" yap
             ham_isim = tds[0]
             if "," in ham_isim:
                 soyad, ad = ham_isim.split(",", 1)
@@ -309,7 +313,7 @@ def marmara_scrape() -> list:
             else:
                 isim = ham_isim
 
-            # Örn: "Doç. Dr. (Dr. Öğr. Üyesi)" -> "Doç. Dr."
+            # Orn: "Doç. Dr. (Dr. Öğr. Üyesi)" -> "Doç. Dr."
             unvan = tds[1].split("(")[0].strip() or "Dr."
 
             hocalar.append({
@@ -328,36 +332,36 @@ def marmara_scrape() -> list:
     time.sleep(1)
     return hocalar
 
-#tobb etu
+#BeautifulSoup ile TOBB ETU web sitesinden veri cekme
 def tobb_etu_scrape() -> list:
     print(" -> TOBB ETÜ taranıyor...")
     url = "https://www.etu.edu.tr/tr/bolum/bilgisayar-muhendisligi/akademik-kadro"
     hocalar = []
 
     try:
-        cevap = requests.get(url, headers=HEADERS, timeout=45)
-        if cevap.status_code != 200:
+        cevap = requests.get(url, headers=HEADERS, timeout=45) #web sayfasindan verileri ceker
+        if cevap.status_code != 200: #veri gelmezse hata verir
             print(f"    [!] TOBB ETÜ: Sayfa açılamadı (HTTP {cevap.status_code})")
             return []
 
-        soup = BeautifulSoup(cevap.text, "html.parser")
-        for kart in soup.find_all("article", class_="user-list__item"):
-            h3 = kart.find("h3")
+        soup = BeautifulSoup(cevap.text, "html.parser") #html yapisini okur
+        for kart in soup.find_all("article", class_="user-list__item"): #article etiketlerini bulur
+            h3 = kart.find("h3") #h3 etiketlerini bulur
             if not h3:
                 continue
 
             # <h3><strong>Ahmet Murat Özbayoğlu</strong>, Prof. Dr.</h3>
             strong = h3.find("strong")
-            isim = strong.get_text(" ", strip=True) if strong else ""
+            isim = strong.get_text(" ", strip=True) if strong else "" #metin varsa isim degiskene atar
             tum_h3 = h3.get_text(" ", strip=True)
-            ham_unvan = tum_h3.split(",", 1)[1].strip() if "," in tum_h3 else "Dr."
+            ham_unvan = tum_h3.split(",", 1)[1].strip() if "," in tum_h3 else "Dr." #unvanı degiskene atar
 
-            # Araştırma Alanları <div class="user-list__detail__info__arastirma"> -> <li>
+            # Arastirma Alanlari <div class="user-list__detail__info__arastirma"> -> <li>
             konular = []
-            arastirma = kart.find("div", class_="user-list__detail__info__arastirma")
+            arastirma = kart.find("div", class_="user-list__detail__info__arastirma") #arastirma alanlarini bulur
             if arastirma:
-                for li in arastirma.find_all("li"):
-                    for parca in re.split(r"[,;]", li.get_text(" ", strip=True)):
+                for li in arastirma.find_all("li"): #li etiketlerini bulur
+                    for parca in re.split(r"[,;]", li.get_text(" ", strip=True)): #regex ile metinleri ayirir
                         if parca.strip():
                             konular.append(parca.strip())
 
@@ -377,7 +381,7 @@ def tobb_etu_scrape() -> list:
     time.sleep(1)
     return hocalar
 
-#gebze teknik
+#Selenium ile Gebze Teknik web sitesinden veri cekme
 def gtu_scrape() -> list:
     print(" -> GTÜ taranıyor (Selenium ile)...")
     url = "https://www.gtu.edu.tr/kategori/98/12/display.aspx"
@@ -386,21 +390,21 @@ def gtu_scrape() -> list:
 
     try:
         options = Options()
-        options.add_argument("--headless=new")
-        driver = webdriver.Chrome(options=options)
-        driver.get(url)
+        options.add_argument("--headless=new") # Pencere açmadan arka planda çalışır
+        driver = webdriver.Chrome(options=options) #chrome tarayiciyi acar
+        driver.get(url) #belirtilen url'yi acar
 
         WebDriverWait(driver, 30).until(
-            EC.presence_of_element_located((By.CLASS_NAME, "details"))
+            EC.presence_of_element_located((By.CLASS_NAME, "details")) #details etikete sahip elemani bekler
         )
 
-        soup = BeautifulSoup(driver.page_source, "html.parser")
-        for detay in soup.find_all("div", class_="details"):
-            isim_el = detay.find("div", class_="name")
+        soup = BeautifulSoup(driver.page_source, "html.parser") #html yapisini okur
+        for detay in soup.find_all("div", class_="details"): #details etiketlerini bulur
+            isim_el = detay.find("div", class_="name") #name etketelerini bulur
             if not isim_el:
                 continue
 
-            unvan, isim = unvan_ve_isim_ayir(isim_el.get_text(" ", strip=True))
+            unvan, isim = unvan_ve_isim_ayir(isim_el.get_text(" ", strip=True)) #unvan ve isim ayirir
             if isim:
                 hocalar.append({
                     "name": isim,
@@ -419,7 +423,7 @@ def gtu_scrape() -> list:
 
     return hocalar
 
-#yildiz teknik
+#Selenium ile Yıldız Teknik web sitesinden veri cekme
 def ytu_scrape() -> list:
     print(" -> YTÜ taranıyor (Selenium ile)...")
     url = "https://ce.yildiz.edu.tr/genel-sayfa/tr/6101bdc16e7d0a23894f3bf2/akademik-personel"
@@ -428,21 +432,21 @@ def ytu_scrape() -> list:
 
     try:
         options = Options()
-        options.add_argument("--headless=new")
-        driver = webdriver.Chrome(options=options)
-        driver.get(url)
+        options.add_argument("--headless=new") # Pencere açmadan arka planda çalışır
+        driver = webdriver.Chrome(options=options) #chrome tarayiciyi acar
+        driver.get(url) #belirtilen url'yi acar
 
         WebDriverWait(driver, 30).until(
-            EC.presence_of_element_located((By.CLASS_NAME, "article-content"))
+            EC.presence_of_element_located((By.CLASS_NAME, "article-content")) #article-content etiketine sahip elemani bekler
         )
 
-        soup = BeautifulSoup(driver.page_source, "html.parser")
-        for bolum in soup.find_all("section", class_="article-content"):
-            span = bolum.find("span", style=lambda s: s and "20px" in s)
+        soup = BeautifulSoup(driver.page_source, "html.parser") #html yapisini okur
+        for bolum in soup.find_all("section", class_="article-content"): #article-content etiketlerini bulur
+            span = bolum.find("span", style=lambda s: s and "20px" in s) #span etiketlerini bulur
             if not span:
                 continue
 
-            unvan, isim = unvan_ve_isim_ayir(span.get_text(" ", strip=True))
+            unvan, isim = unvan_ve_isim_ayir(span.get_text(" ", strip=True)) #unvan ve isim ayirir
             if isim:
                 hocalar.append({
                     "name": isim,
@@ -462,10 +466,8 @@ def ytu_scrape() -> list:
     return hocalar
 
 def tum_verileri_cek() -> list:
-    """
-    Tüm üniversitelerin scraping fonksiyonlarını çağırır,
-    sonuçları birleştirip döner.
-    """
+    #Tüm universitelerin scraping fonksiyonlarını cagirir, sonuclari birlestirip doner.
+
     print("[*] Web scraping başlatıldı...\n")
     tum_hocalar = []
 
@@ -483,8 +485,7 @@ def tum_verileri_cek() -> list:
     return tum_hocalar
 
 
-def json_kaydet(veri: list, dosya_yolu: str = "data/web_scraped.json"):
-    """Çekilen veriyi JSON dosyasına kaydeder."""
+def json_kaydet(veri: list, dosya_yolu: str = "data/web_scraped.json"): #cekilen veriler json olarak kaydedilir
     os.makedirs("data", exist_ok=True)
     with open(dosya_yolu, "w", encoding="utf-8") as f:
         json.dump(veri, f, ensure_ascii=False, indent=2)
