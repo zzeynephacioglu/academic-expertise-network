@@ -1,0 +1,2493 @@
+[
+  {
+    "name": "Süleyman S. Kozat",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Adaptive Filtering Techniques",
+      "Neural Networks and Applications",
+      "Reinforcement Learning in Robotics"
+    ]
+  },
+  {
+    "name": "Tolga Çukur",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image and Signal Denoising Methods",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Sparse and Compressive Sensing Techniques"
+    ]
+  },
+  {
+    "name": "Cevdet Aykanat",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Parallel Computing and Optimization Techniques",
+      "Matrix Theory and Algorithms",
+      "Distributed and Parallel Computing Systems",
+      "Computer Graphics and Visualization Techniques"
+    ]
+  },
+  {
+    "name": "Erman Ayday",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Cryptography and Data Security",
+      "Cloud Data Security Solutions",
+      "Adversarial Robustness in Machine Learning"
+    ]
+  },
+  {
+    "name": "Billur Barshan",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Robotics and Sensor-Based Localization",
+      "Context-Aware Activity Recognition Systems"
+    ]
+  },
+  {
+    "name": "Özgür Ulusoy",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Database Systems and Queries",
+      "Information Retrieval and Search Behavior",
+      "Distributed systems and fault tolerance",
+      "Data Management and Algorithms"
+    ]
+  },
+  {
+    "name": "Varol Akman",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Logic, Reasoning, and Knowledge",
+      "AI-based Problem Solving and Planning",
+      "Computer Graphics and Visualization Techniques"
+    ]
+  },
+  {
+    "name": "Nail Akar",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Traffic and Congestion Control",
+      "Age of Information Optimization"
+    ]
+  },
+  {
+    "name": "Uğur Güdükbay",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Computer Graphics and Visualization Techniques",
+      "3D Shape Modeling and Analysis",
+      "Video Analysis and Summarization",
+      "Image Retrieval and Classification Techniques",
+      "Video Surveillance and Tracking Methods"
+    ]
+  },
+  {
+    "name": "Eray Tüzün",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Software Engineering Research",
+      "Advanced Software Engineering Methodologies",
+      "Software Testing and Debugging Techniques",
+      "Open Source Software Innovations"
+    ]
+  },
+  {
+    "name": "Fazlı Can",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Information Retrieval and Search Behavior",
+      "Advanced Database Systems and Queries",
+      "Advanced Text Analysis Techniques",
+      "Advanced Clustering Algorithms Research"
+    ]
+  },
+  {
+    "name": "Selim Aksoy",
+    "title": "Prof. Dr.",
+    "university": "Bilkent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Image Retrieval and Classification Techniques",
+      "Advanced Image and Video Retrieval Techniques",
+      "Automated Road and Building Extraction"
+    ]
+  },
+  {
+    "name": "Mehmet Önder Efe",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Fuzzy Logic and Control Systems",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Suat Özdemir",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Security in Wireless Sensor Networks",
+      "Energy Efficient Wireless Sensor Networks",
+      "IoT and Edge/Fog Computing",
+      "Internet of Things and AI"
+    ]
+  },
+  {
+    "name": "Pınar Duygulu",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image Retrieval and Classification Techniques",
+      "Advanced Image and Video Retrieval Techniques",
+      "Video Analysis and Summarization",
+      "Multimodal Machine Learning Applications",
+      "Handwritten Text Recognition Techniques"
+    ]
+  },
+  {
+    "name": "Erkut Erdem",
+    "title": "Prof. Dr.",
+    "university": "Hacettepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Multimodal Machine Learning Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Advanced Neural Network Applications",
+      "Image Retrieval and Classification Techniques",
+      "Visual Attention and Saliency Detection"
+    ]
+  },
+  {
+    "name": "Ahmet Murat Tekalp",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Image and Video Quality Assessment",
+      "Advanced Image Processing Techniques",
+      "Video Surveillance and Tracking Methods",
+      "Advanced Data Compression Techniques"
+    ]
+  },
+  {
+    "name": "Öznur Özkasap",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Peer-to-Peer Network Technologies",
+      "Opportunistic and Delay-Tolerant Networks",
+      "Blockchain Technology Applications and Security",
+      "Distributed systems and fault tolerance",
+      "Network Traffic and Congestion Control"
+    ]
+  },
+  {
+    "name": "Tevfik Metin Sezgin",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Interactive and Immersive Displays",
+      "3D Shape Modeling and Analysis",
+      "Usability and User Interface Design",
+      "Handwritten Text Recognition Techniques"
+    ]
+  },
+  {
+    "name": "Engin Erzin",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Speech and Audio Processing",
+      "Speech Recognition and Synthesis",
+      "Emotion and Mood Recognition",
+      "Human Motion and Animation",
+      "Music and Audio Processing"
+    ]
+  },
+  {
+    "name": "Y. Yemez",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "3D Shape Modeling and Analysis",
+      "Speech and Audio Processing",
+      "Computer Graphics and Visualization Techniques",
+      "Image Retrieval and Classification Techniques",
+      "Human Motion and Animation"
+    ]
+  },
+  {
+    "name": "Deniz Yüret",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Topic Modeling",
+      "Speech and dialogue systems",
+      "Sentiment Analysis and Opinion Mining"
+    ]
+  },
+  {
+    "name": "Aykut Erdem",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Multimodal Machine Learning Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Image Retrieval and Classification Techniques",
+      "Topic Modeling",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Erkut Erdem",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Multimodal Machine Learning Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Advanced Neural Network Applications",
+      "Image Retrieval and Classification Techniques",
+      "Visual Attention and Saliency Detection"
+    ]
+  },
+  {
+    "name": "Ali Hürriyetoğlu",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Sentiment Analysis and Opinion Mining",
+      "Natural Language Processing Techniques",
+      "Text and Document Classification Technologies"
+    ]
+  },
+  {
+    "name": "Alptekın Küpçü",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cryptography and Data Security",
+      "Cloud Data Security Solutions",
+      "Blockchain Technology Applications and Security",
+      "Advanced Authentication Protocols Security",
+      "Privacy-Preserving Technologies in Data"
+    ]
+  },
+  {
+    "name": "Alper Tunga Erdogan",
+    "title": "Prof. Dr.",
+    "university": "Koc University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Adaptive Filtering Techniques",
+      "Blind Source Separation Techniques",
+      "Speech and Audio Processing"
+    ]
+  },
+  {
+    "name": "Erkay Savaş",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cryptographic Implementations and Security",
+      "Cryptography and Residue Arithmetic",
+      "Cryptography and Data Security",
+      "Cloud Data Security Solutions"
+    ]
+  },
+  {
+    "name": "Albert William Levi",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Authentication Protocols Security",
+      "Cryptography and Data Security",
+      "Security in Wireless Sensor Networks",
+      "Energy Efficient Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Esra Erdem",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Logic, Reasoning, and Knowledge",
+      "AI-based Problem Solving and Planning",
+      "Multi-Agent Systems and Negotiation",
+      "Constraint Satisfaction and Optimization"
+    ]
+  },
+  {
+    "name": "Özcan Öztürk",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Parallel Computing and Optimization Techniques",
+      "Embedded Systems Design Techniques",
+      "Real-Time Systems Scheduling",
+      "Interconnection Networks and Systems"
+    ]
+  },
+  {
+    "name": "Kamer Kaya",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Graph Theory and Algorithms",
+      "Parallel Computing and Optimization Techniques",
+      "Complexity and Algorithms in Graphs",
+      "Cryptography and Data Security"
+    ]
+  },
+  {
+    "name": "Berrin A. Yanikoglu",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Handwritten Text Recognition Techniques",
+      "Advanced Neural Network Applications",
+      "Sentiment Analysis and Opinion Mining",
+      "Biometric Identification and Security",
+      "User Authentication and Security Systems"
+    ]
+  },
+  {
+    "name": "Erchan Aptoula",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Advanced Neural Network Applications",
+      "Image Retrieval and Classification Techniques",
+      "Domain Adaptation and Few-Shot Learning"
+    ]
+  },
+  {
+    "name": "Özgür Erçetin",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Age of Information Optimization",
+      "Network Traffic and Congestion Control",
+      "Mobile Ad Hoc Networks",
+      "Wireless Networks and Protocols"
+    ]
+  },
+  {
+    "name": "Yücel Saygın",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Data Management and Algorithms",
+      "Sentiment Analysis and Opinion Mining",
+      "Cloud Data Security Solutions"
+    ]
+  },
+  {
+    "name": "Selim Saffet Balcisoy",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Interactive and Immersive Displays",
+      "Computer Graphics and Visualization Techniques",
+      "Data Visualization and Analytics",
+      "Augmented Reality Applications",
+      "Virtual Reality Applications and Impacts"
+    ]
+  },
+  {
+    "name": "Cemal Yılmaz",
+    "title": "Prof. Dr.",
+    "university": "Sabanci University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Testing and Debugging Techniques",
+      "Software Engineering Techniques and Practices",
+      "Advanced Software Engineering Methodologies",
+      "Software Engineering Research",
+      "Software System Performance and Reliability"
+    ]
+  },
+  {
+    "name": "Orhan Dağdevıren",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Mobile Ad Hoc Networks",
+      "Security in Wireless Sensor Networks",
+      "Complexity and Algorithms in Graphs"
+    ]
+  },
+  {
+    "name": "Tahsin Öner",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Algebra and Logic",
+      "Fuzzy Logic and Control Systems"
+    ]
+  },
+  {
+    "name": "Oğuz Dikenelli",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Multi-Agent Systems and Negotiation",
+      "Semantic Web and Ontologies",
+      "Advanced Software Engineering Methodologies",
+      "Access Control and Trust",
+      "Service-Oriented Architecture and Web Services"
+    ]
+  },
+  {
+    "name": "Geylani Kardaş",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Model-Driven Software Engineering Techniques",
+      "Multi-Agent Systems and Negotiation",
+      "Advanced Software Engineering Methodologies",
+      "Semantic Web and Ontologies",
+      "Embedded Systems Design Techniques"
+    ]
+  },
+  {
+    "name": "Özgü Can",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Semantic Web and Ontologies",
+      "Access Control and Trust",
+      "Network Security and Intrusion Detection",
+      "Privacy-Preserving Technologies in Data",
+      "Information and Cyber Security"
+    ]
+  },
+  {
+    "name": "Hasan Bulut",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Distributed and Parallel Computing Systems",
+      "Service-Oriented Architecture and Web Services",
+      "Distributed systems and fault tolerance",
+      "Advanced Database Systems and Queries"
+    ]
+  },
+  {
+    "name": "Tarık Kışla",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Topic Modeling",
+      "Educational Technology and E-Learning"
+    ]
+  },
+  {
+    "name": "Radosveta İvanova SOKULLU",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Wireless Networks and Protocols",
+      "Mobile Ad Hoc Networks",
+      "IoT and Edge/Fog Computing"
+    ]
+  },
+  {
+    "name": "Muge Fesci Sayit",
+    "title": "Prof. Dr.",
+    "university": "Ege University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Traffic and Congestion Control",
+      "Software-Defined Networks and 5G",
+      "Image and Video Quality Assessment",
+      "Caching and Content Delivery",
+      "Peer-to-Peer Network Technologies"
+    ]
+  },
+  {
+    "name": "Derya Birant",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Data Mining Algorithms and Applications",
+      "Machine Learning and Data Classification",
+      "Advanced Clustering Algorithms Research",
+      "Text and Document Classification Technologies"
+    ]
+  },
+  {
+    "name": "Efendi N. Nasibov",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Fuzzy Logic and Control Systems",
+      "Advanced Clustering Algorithms Research",
+      "Data Mining and Machine Learning Applications"
+    ]
+  },
+  {
+    "name": "Gökhan Dalkılıç",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Authentication Protocols Security",
+      "Cryptographic Implementations and Security",
+      "Network Security and Intrusion Detection",
+      "RFID technology advancements",
+      "IoT and Edge/Fog Computing"
+    ]
+  },
+  {
+    "name": "Semih Utku",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "RFID technology advancements",
+      "Sentiment Analysis and Opinion Mining",
+      "Blockchain Technology Applications and Security",
+      "Image Retrieval and Classification Techniques"
+    ]
+  },
+  {
+    "name": "Fidan Nuriyeva",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Complexity and Algorithms in Graphs",
+      "Metaheuristic Optimization Algorithms Research"
+    ]
+  },
+  {
+    "name": "Mehmet Hilal Özcanhan",
+    "title": "Prof. Dr.",
+    "university": "Dokuz Eylul University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "RFID technology advancements",
+      "Advanced Authentication Protocols Security",
+      "Cryptographic Implementations and Security",
+      "IoT and Edge/Fog Computing"
+    ]
+  },
+  {
+    "name": "Şeref Sağıroğlu",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Biometric Identification and Security",
+      "Neural Networks and Applications",
+      "Information and Cyber Security",
+      "Privacy-Preserving Technologies in Data",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Muhammet Ali Akcayol",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Fuzzy Logic and Control Systems",
+      "Information Retrieval and Search Behavior",
+      "Mobile Ad Hoc Networks",
+      "Wireless Networks and Protocols",
+      "Network Traffic and Congestion Control"
+    ]
+  },
+  {
+    "name": "Hüseyin Polat",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Recommender Systems and Techniques",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Murat Yılmaz",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Software Engineering Research",
+      "Advanced Software Engineering Methodologies"
+    ]
+  },
+  {
+    "name": "Murat Dener",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Security in Wireless Sensor Networks",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "İbrahim Alper Doğru",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Malware Detection Techniques",
+      "Spam and Phishing Detection",
+      "Security and Verification in Computing",
+      "Network Security and Intrusion Detection",
+      "Hate Speech and Cyberbullying Detection"
+    ]
+  },
+  {
+    "name": "Nursel Yalçın",
+    "title": "Prof. Dr.",
+    "university": "Gazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Speech Recognition and Synthesis",
+      "Information and Cyber Security",
+      "Speech and Audio Processing",
+      "Speech and dialogue systems",
+      "Digital and Cyber Forensics"
+    ]
+  },
+  {
+    "name": "Cüneyt Bayılmış",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Networks and Protocols",
+      "Advanced Neural Network Applications",
+      "Energy Efficient Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Emrah Aydemir",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Biometric Identification and Security",
+      "Text and Document Classification Technologies"
+    ]
+  },
+  {
+    "name": "Nejat Yumuşak",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Devrim Akgün",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Parallel Computing and Optimization Techniques",
+      "Image Retrieval and Classification Techniques",
+      "Advanced Neural Network Applications",
+      "Computer Science and Engineering",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Celal Çeken",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Networks and Protocols",
+      "Wireless Communication Networks Research",
+      "Energy Efficient Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Cemil Öz",
+    "title": "Prof. Dr.",
+    "university": "Sakarya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Hand Gesture Recognition Systems",
+      "Gaze Tracking and Assistive Technology",
+      "Advanced Neural Network Applications",
+      "Context-Aware Activity Recognition Systems",
+      "Computer Graphics and Visualization Techniques"
+    ]
+  },
+  {
+    "name": "İbrahim Yücel Özbek",
+    "title": "Prof. Dr.",
+    "university": "Ataturk University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Speech and Audio Processing",
+      "Speech Recognition and Synthesis",
+      "Music and Audio Processing"
+    ]
+  },
+  {
+    "name": "Ahmet Arslan",
+    "title": "Prof. Dr.",
+    "university": "Selcuk University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Fuzzy Logic and Control Systems",
+      "Metaheuristic Optimization Algorithms Research",
+      "Data Mining and Machine Learning Applications"
+    ]
+  },
+  {
+    "name": "Nurettin Doğan",
+    "title": "Prof. Dr.",
+    "university": "Selcuk University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Chaos-based Image/Signal Encryption",
+      "Computer Science and Engineering",
+      "Advanced Steganography and Watermarking Techniques"
+    ]
+  },
+  {
+    "name": "Humar Kahramanlı",
+    "title": "Prof. Dr.",
+    "university": "Selcuk University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Artificial Immune Systems Applications",
+      "Metaheuristic Optimization Algorithms Research",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Onur Demirörs",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Software Engineering Research",
+      "Advanced Software Engineering Methodologies",
+      "Model-Driven Software Engineering Techniques"
+    ]
+  },
+  {
+    "name": "Fevzi Belli",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Testing and Debugging Techniques",
+      "Formal Methods in Verification",
+      "Advanced Software Engineering Methodologies",
+      "Software Engineering Techniques and Practices",
+      "Software Reliability and Analysis Research"
+    ]
+  },
+  {
+    "name": "Tuğkan Tuğlular",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Testing and Debugging Techniques",
+      "Software Engineering Techniques and Practices",
+      "Advanced Software Engineering Methodologies",
+      "Model-Driven Software Engineering Techniques",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Tolga Ayav",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Testing and Debugging Techniques",
+      "Formal Methods in Verification",
+      "VLSI and Analog Circuit Testing",
+      "Embedded Systems Design Techniques",
+      "Real-Time Systems Scheduling"
+    ]
+  },
+  {
+    "name": "Yalın Baştanlar",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Advanced Vision and Imaging",
+      "Advanced Image and Video Retrieval Techniques",
+      "Robotics and Sensor-Based Localization"
+    ]
+  },
+  {
+    "name": "F. Acar Savacı",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Neural Networks and Applications",
+      "Music and Audio Processing"
+    ]
+  },
+  {
+    "name": "Selma Tekır",
+    "title": "Prof. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Sentiment Analysis and Opinion Mining",
+      "Natural Language Processing Techniques",
+      "Software Engineering Research"
+    ]
+  },
+  {
+    "name": "Orhun Kara",
+    "title": "Doç. Dr.",
+    "university": "Izmir Institute of Technology",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cryptographic Implementations and Security",
+      "Cryptography and Residue Arithmetic",
+      "Cryptography and Data Security"
+    ]
+  },
+  {
+    "name": "Ali C. Begen",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Traffic and Congestion Control",
+      "Image and Video Quality Assessment",
+      "Caching and Content Delivery",
+      "Video Coding and Compression Technologies"
+    ]
+  },
+  {
+    "name": "M. Reha Civanlar",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Image and Video Quality Assessment",
+      "Network Traffic and Congestion Control",
+      "Advanced Data Compression Techniques"
+    ]
+  },
+  {
+    "name": "Hasan Sözer",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Testing and Debugging Techniques",
+      "Advanced Software Engineering Methodologies",
+      "Software Engineering Research",
+      "Model-Driven Software Engineering Techniques",
+      "Software Engineering Techniques and Practices"
+    ]
+  },
+  {
+    "name": "İlker Hamzaoğlu",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Advanced Data Compression Techniques",
+      "Embedded Systems Design Techniques",
+      "Digital Filter Design and Implementation"
+    ]
+  },
+  {
+    "name": "Olcay Taner Yıldız",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Natural Language Processing Techniques",
+      "Topic Modeling",
+      "Machine Learning and Data Classification",
+      "Data Mining and Machine Learning Applications"
+    ]
+  },
+  {
+    "name": "Ethem Alpaydın",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Neural Networks and Applications",
+      "Machine Learning and Data Classification",
+      "Machine Learning and Algorithms",
+      "Data Mining and Machine Learning Applications",
+      "Machine Learning and ELM"
+    ]
+  },
+  {
+    "name": "Hasan F. Ateş",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Advanced Data Compression Techniques",
+      "Advanced Neural Network Applications",
+      "Image and Video Quality Assessment",
+      "Video Surveillance and Tracking Methods"
+    ]
+  },
+  {
+    "name": "İsmail Arı",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Database Systems and Queries",
+      "Cloud Computing and Resource Management",
+      "Data Mining Algorithms and Applications",
+      "Data Management and Algorithms",
+      "Software System Performance and Reliability"
+    ]
+  },
+  {
+    "name": "A. Tanju Erdem",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Video Surveillance and Tracking Methods",
+      "Speech and Audio Processing",
+      "Advanced Vision and Imaging",
+      "Advanced Image Processing Techniques"
+    ]
+  },
+  {
+    "name": "Cenk Demiroğlu",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing",
+      "Emotion and Mood Recognition",
+      "Biometric Identification and Security"
+    ]
+  },
+  {
+    "name": "İsmail Aktürk",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Parallel Computing and Optimization Techniques",
+      "Distributed and Parallel Computing Systems",
+      "Embedded Systems Design Techniques",
+      "Energy Efficiency in Computing",
+      "Distributed systems and fault tolerance"
+    ]
+  },
+  {
+    "name": "Kübra Kalkan",
+    "title": "Prof. Dr.",
+    "university": "Ozyegin University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Blockchain Technology Applications and Security",
+      "IoT and Edge/Fog Computing",
+      "Software-Defined Networks and 5G",
+      "Blockchain Technology in Education and Learning",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "İbrahim Akman",
+    "title": "Prof. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Software Engineering Research",
+      "Usability and User Interface Design"
+    ]
+  },
+  {
+    "name": "Murat Koyuncu",
+    "title": "Prof. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Database Systems and Queries",
+      "Fuzzy Logic and Control Systems",
+      "Data Management and Algorithms",
+      "Image Retrieval and Classification Techniques",
+      "Energy Efficient Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Gökhan Şengül",
+    "title": "Prof. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image Retrieval and Classification Techniques",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Hürevren Kılıç",
+    "title": "Doç. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cellular Automata and Applications",
+      "Multi-Agent Systems and Negotiation",
+      "Software Engineering Research",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Beytullah Yildiz",
+    "title": "Doç. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Service-Oriented Architecture and Web Services",
+      "Topic Modeling",
+      "Distributed and Parallel Computing Systems",
+      "Distributed systems and fault tolerance",
+      "Text and Document Classification Technologies"
+    ]
+  },
+  {
+    "name": "Hakan Tora",
+    "title": "Doç. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Speech and Audio Processing",
+      "Speech Recognition and Synthesis",
+      "Face and Expression Recognition",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Saeid Kazemzadeh Azad",
+    "title": "Doç. Dr.",
+    "university": "Atilim University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Advanced Multi-Objective Optimization Algorithms"
+    ]
+  },
+  {
+    "name": "Mustafa Sert",
+    "title": "Prof. Dr.",
+    "university": "Baskent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Music and Audio Processing",
+      "Speech Recognition and Synthesis",
+      "Video Analysis and Summarization",
+      "Image Retrieval and Classification Techniques",
+      "Speech and Audio Processing"
+    ]
+  },
+  {
+    "name": "Emre Sümer",
+    "title": "Prof. Dr.",
+    "university": "Baskent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Automated Road and Building Extraction",
+      "Advanced Neural Network Applications",
+      "Medical Image Segmentation Techniques"
+    ]
+  },
+  {
+    "name": "Hamit Erdem",
+    "title": "Prof. Dr.",
+    "university": "Baskent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Speech Recognition and Synthesis",
+      "Speech and Audio Processing",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Murat Paşa Uysal",
+    "title": "Doç. Dr.",
+    "university": "Baskent University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Advanced Software Engineering Methodologies",
+      "Software Engineering Research",
+      "Teaching and Learning Programming"
+    ]
+  },
+  {
+    "name": "Hayri Sever",
+    "title": "Prof. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Information Retrieval and Search Behavior",
+      "Data Mining Algorithms and Applications",
+      "Rough Sets and Fuzzy Logic",
+      "Natural Language Processing Techniques"
+    ]
+  },
+  {
+    "name": "Gül Tokdemir",
+    "title": "Prof. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Software Engineering Research",
+      "Model-Driven Software Engineering Techniques",
+      "Usability and User Interface Design"
+    ]
+  },
+  {
+    "name": "Mehmet Resit Tolun",
+    "title": "Doç. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Data Mining Algorithms and Applications",
+      "Video Coding and Compression Technologies",
+      "Image and Video Quality Assessment",
+      "Advanced Data Compression Techniques"
+    ]
+  },
+  {
+    "name": "Tolga Pusatlı",
+    "title": "Doç. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Software Engineering Techniques and Practices",
+      "Information and Cyber Security",
+      "Software Engineering Research",
+      "User Authentication and Security Systems"
+    ]
+  },
+  {
+    "name": "Barbaros Preveze",
+    "title": "Doç. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Networks and Protocols",
+      "Mobile Ad Hoc Networks",
+      "Network Traffic and Congestion Control",
+      "Cognitive Radio Networks and Spectrum Sensing"
+    ]
+  },
+  {
+    "name": "Serdar Arslan",
+    "title": "Doç. Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Image and Video Retrieval Techniques",
+      "Image Retrieval and Classification Techniques",
+      "Topic Modeling",
+      "Information Retrieval and Search Behavior",
+      "Sentiment Analysis and Opinion Mining"
+    ]
+  },
+  {
+    "name": "Talha Karadeniz",
+    "title": "Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image Retrieval and Classification Techniques",
+      "Data Mining and Machine Learning Applications",
+      "Video Analysis and Summarization",
+      "Advanced Image and Video Retrieval Techniques"
+    ]
+  },
+  {
+    "name": "Abdül Kadir Görür",
+    "title": "Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Text and Document Classification Technologies",
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices"
+    ]
+  },
+  {
+    "name": "Ulaş Beldek",
+    "title": "Dr.",
+    "university": "Cankaya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Evolutionary Algorithms and Applications",
+      "Neural Networks and Applications",
+      "Fuzzy Logic and Control Systems"
+    ]
+  },
+  {
+    "name": "Murat Ekіncі",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Biometric Identification and Security",
+      "Video Surveillance and Tracking Methods",
+      "Human Pose and Action Recognition"
+    ]
+  },
+  {
+    "name": "Temel Kayıkçıoğlu",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Gaze Tracking and Assistive Technology"
+    ]
+  },
+  {
+    "name": "Güzin Ulutaş",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Steganography and Watermarking Techniques",
+      "Digital Media Forensic Detection",
+      "Chaos-based Image/Signal Encryption",
+      "Cryptography and Data Security",
+      "Image Retrieval and Classification Techniques"
+    ]
+  },
+  {
+    "name": "Vasif V. Nabiyev",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Steganography and Watermarking Techniques",
+      "Chaos-based Image/Signal Encryption",
+      "Face recognition and analysis",
+      "Digital Media Forensic Detection",
+      "Image Retrieval and Classification Techniques"
+    ]
+  },
+  {
+    "name": "Fevzi Karslı",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Automated Road and Building Extraction",
+      "Satellite Image Processing and Photogrammetry",
+      "Remote-Sensing Image Classification"
+    ]
+  },
+  {
+    "name": "Hamdi Tolga Kahraman",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Advanced Multi-Objective Optimization Algorithms",
+      "Data Mining and Machine Learning Applications"
+    ]
+  },
+  {
+    "name": "Mustafa Ulutaş",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Steganography and Watermarking Techniques",
+      "Chaos-based Image/Signal Encryption",
+      "Digital Media Forensic Detection",
+      "Cryptography and Data Security"
+    ]
+  },
+  {
+    "name": "Bekır Dızdaroğlu",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image and Signal Denoising Methods",
+      "Image Enhancement Techniques",
+      "Advanced Image Processing Techniques",
+      "Medical Image Segmentation Techniques",
+      "Computer Science and Engineering"
+    ]
+  },
+  {
+    "name": "Önder Aydemir",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Gaze Tracking and Assistive Technology"
+    ]
+  },
+  {
+    "name": "Tuğrul Çavdar",
+    "title": "Prof. Dr.",
+    "university": "Karadeniz Technical University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Communication Networks Research",
+      "Cognitive Radio Networks and Spectrum Sensing",
+      "Metaheuristic Optimization Algorithms Research"
+    ]
+  },
+  {
+    "name": "Derviş Karaboğa",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Artificial Immune Systems Applications",
+      "Fuzzy Logic and Control Systems",
+      "Artificial Intelligence Applications"
+    ]
+  },
+  {
+    "name": "Nurhan Karaboğa",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Digital Filter Design and Implementation",
+      "Advanced Adaptive Filtering Techniques",
+      "Metaheuristic Optimization Algorithms Research",
+      "Image and Signal Denoising Methods"
+    ]
+  },
+  {
+    "name": "Veysel Aslantaş",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image Enhancement Techniques",
+      "Advanced Steganography and Watermarking Techniques",
+      "Advanced Vision and Imaging"
+    ]
+  },
+  {
+    "name": "Alper Baştürk",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image and Signal Denoising Methods",
+      "Image Enhancement Techniques",
+      "Advanced Neural Network Applications",
+      "Metaheuristic Optimization Algorithms Research",
+      "Advanced Image Processing Techniques"
+    ]
+  },
+  {
+    "name": "Lale Özbakır",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Metaheuristic Optimization Algorithms Research",
+      "Data Mining Algorithms and Applications"
+    ]
+  },
+  {
+    "name": "Emel Kızılkaya Aydoğan",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Rough Sets and Fuzzy Logic"
+    ]
+  },
+  {
+    "name": "Mete Çelik",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining Algorithms and Applications",
+      "Data Management and Algorithms",
+      "Time Series Analysis and Forecasting",
+      "Data Mining and Machine Learning Applications"
+    ]
+  },
+  {
+    "name": "Mehmet Emin Yüksel",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image and Signal Denoising Methods",
+      "Image Enhancement Techniques",
+      "Advanced Image Processing Techniques",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Selçuk Aslan",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Artificial Immune Systems Applications",
+      "Parallel Computing and Optimization Techniques"
+    ]
+  },
+  {
+    "name": "Celal Öztürk",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Evolutionary Algorithms and Applications",
+      "Advanced Neural Network Applications",
+      "Energy Efficient Wireless Sensor Networks",
+      "Mobile Ad Hoc Networks"
+    ]
+  },
+  {
+    "name": "Bahriye Akay",
+    "title": "Prof. Dr.",
+    "university": "Erciyes University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Artificial Immune Systems Applications",
+      "Evolutionary Algorithms and Applications",
+      "AI in cancer detection"
+    ]
+  },
+  {
+    "name": "Serkan Akoğul",
+    "title": "Doç. Dr.",
+    "university": "Pamukkale University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Advanced Clustering Algorithms Research",
+      "Bayesian Methods and Mixture Models"
+    ]
+  },
+  {
+    "name": "Tufan Turacı",
+    "title": "Doç. Dr.",
+    "university": "Pamukkale University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Graph Theory Research",
+      "Graph Labeling and Dimension Problems",
+      "Complexity and Algorithms in Graphs",
+      "Graph Theory and Algorithms"
+    ]
+  },
+  {
+    "name": "Elif Haytaoğlu",
+    "title": "Doç. Dr.",
+    "university": "Pamukkale University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Data Storage Technologies",
+      "Error Correcting Code Techniques",
+      "Energy Efficient Wireless Sensor Networks",
+      "Mobile Ad Hoc Networks"
+    ]
+  },
+  {
+    "name": "Gürhan Gündüz",
+    "title": "Doç. Dr.",
+    "university": "Pamukkale University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Distributed and Parallel Computing Systems",
+      "Cloud Computing and Resource Management",
+      "Network Traffic and Congestion Control",
+      "Parallel Computing and Optimization Techniques",
+      "Software System Performance and Reliability"
+    ]
+  },
+  {
+    "name": "Mustafa Demirci",
+    "title": "Prof. Dr.",
+    "university": "Akdeniz University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Algebra and Logic",
+      "Rough Sets and Fuzzy Logic"
+    ]
+  },
+  {
+    "name": "Alper Bilge",
+    "title": "Prof. Dr.",
+    "university": "Akdeniz University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Recommender Systems and Techniques",
+      "Privacy-Preserving Technologies in Data",
+      "Information Retrieval and Search Behavior",
+      "Spam and Phishing Detection"
+    ]
+  },
+  {
+    "name": "Bilal Alataş",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Data Mining and Machine Learning Applications",
+      "Data Mining Algorithms and Applications",
+      "Artificial Immune Systems Applications",
+      "Sentiment Analysis and Opinion Mining"
+    ]
+  },
+  {
+    "name": "Mehmet Bayğın",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Resul Daş",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Security and Intrusion Detection",
+      "Information and Cyber Security",
+      "Internet Traffic Analysis and Secure E-voting"
+    ]
+  },
+  {
+    "name": "Mehmet Kaya",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining Algorithms and Applications",
+      "Recommender Systems and Techniques",
+      "Information Retrieval and Data Mining"
+    ]
+  },
+  {
+    "name": "Engin Avcı",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Steganography and Watermarking Techniques",
+      "AI in cancer detection",
+      "Wireless Signal Modulation Classification",
+      "Machine Learning and ELM"
+    ]
+  },
+  {
+    "name": "Fatih Özkaynak",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Chaos-based Image/Signal Encryption",
+      "Cryptographic Implementations and Security",
+      "Computer Science and Engineering"
+    ]
+  },
+  {
+    "name": "Ahmet Çınar",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "AI in cancer detection"
+    ]
+  },
+  {
+    "name": "Burak Taşçı",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Advanced Neural Network Applications",
+      "AI in cancer detection"
+    ]
+  },
+  {
+    "name": "Muhammet Baykara",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Security and Intrusion Detection",
+      "Spam and Phishing Detection",
+      "Emotion and Mood Recognition",
+      "Hate Speech and Cyberbullying Detection"
+    ]
+  },
+  {
+    "name": "Galip Aydın",
+    "title": "Prof. Dr.",
+    "university": "Firat University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Distributed and Parallel Computing Systems",
+      "Service-Oriented Architecture and Web Services"
+    ]
+  },
+  {
+    "name": "Cemil Çolak",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "AI in cancer detection"
+    ]
+  },
+  {
+    "name": "Ali Karcı",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Graph Theory and Algorithms",
+      "Complexity and Algorithms in Graphs"
+    ]
+  },
+  {
+    "name": "İpek Balıkçı Çiçek",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "AI in cancer detection",
+      "Explainable Artificial Intelligence (XAI)"
+    ]
+  },
+  {
+    "name": "Ömer Faruk Alçin",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Emotion and Mood Recognition",
+      "Machine Learning and ELM",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Ali Arı",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Brain Tumor Detection and Classification",
+      "AI in cancer detection"
+    ]
+  },
+  {
+    "name": "Kazım Hanbay",
+    "title": "Prof. Dr.",
+    "university": "Inonu University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image Retrieval and Classification Techniques",
+      "Advanced Neural Network Applications",
+      "Medical Image Segmentation Techniques"
+    ]
+  },
+  {
+    "name": "Ahmet Sayar",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Distributed and Parallel Computing Systems",
+      "Service-Oriented Architecture and Web Services",
+      "Cloud Computing and Resource Management",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Sarp Ertürk",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Video Coding and Compression Technologies",
+      "Advanced Data Compression Techniques"
+    ]
+  },
+  {
+    "name": "Süleyman Eken",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cloud Computing and Resource Management",
+      "Advanced Neural Network Applications",
+      "Advanced Database Systems and Queries",
+      "Satellite Image Processing and Photogrammetry"
+    ]
+  },
+  {
+    "name": "Adnan Kavak",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Direction-of-Arrival Estimation Techniques",
+      "Wireless Communication Networks Research"
+    ]
+  },
+  {
+    "name": "Oğuzhan Urhan",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Video Coding and Compression Technologies",
+      "Advanced Data Compression Techniques",
+      "Image and Video Quality Assessment",
+      "Video Surveillance and Tracking Methods",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Suhap Şahın",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Embedded Systems Design Techniques",
+      "Numerical Methods and Algorithms",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Kerem Küçük",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Direction-of-Arrival Estimation Techniques",
+      "Network Security and Intrusion Detection",
+      "Energy Efficient Wireless Sensor Networks",
+      "IoT and Edge/Fog Computing"
+    ]
+  },
+  {
+    "name": "Zeynep Hilal Kilimci",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Sentiment Analysis and Opinion Mining",
+      "Speech Recognition and Synthesis",
+      "Text and Document Classification Technologies"
+    ]
+  },
+  {
+    "name": "Yaşar Becerikli",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Neural Networks and Applications",
+      "Advanced Neural Network Applications",
+      "Fuzzy Logic and Control Systems",
+      "Embedded Systems Design Techniques"
+    ]
+  },
+  {
+    "name": "Sevinç İlhan Omurca",
+    "title": "Prof. Dr.",
+    "university": "Kocaeli University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Sentiment Analysis and Opinion Mining",
+      "Text and Document Classification Technologies",
+      "Natural Language Processing Techniques",
+      "Advanced Text Analysis Techniques"
+    ]
+  },
+  {
+    "name": "Korhan Cengiz",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Internet of Things and AI",
+      "IoT and Edge/Fog Computing",
+      "Metaheuristic Optimization Algorithms Research"
+    ]
+  },
+  {
+    "name": "Gürkan Tuna",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Information and Cyber Security",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Muharrem Tolga Sakallı",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cryptographic Implementations and Security",
+      "Cryptography and Residue Arithmetic",
+      "Computer Science and Engineering",
+      "Chaos-based Image/Signal Encryption"
+    ]
+  },
+  {
+    "name": "Altan Mesut",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Data Compression Techniques",
+      "Video Coding and Compression Technologies",
+      "Advanced Database Systems and Queries",
+      "Natural Language Processing Techniques"
+    ]
+  },
+  {
+    "name": "Tarık Yerlikaya",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Cryptography and Residue Arithmetic",
+      "Cryptographic Implementations and Security",
+      "Cryptography and Data Security",
+      "Web Data Mining and Analysis",
+      "Computer Science and Engineering"
+    ]
+  },
+  {
+    "name": "Oğuzhan Erdem",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Packet Processing and Optimization",
+      "Software-Defined Networks and 5G",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Aydın Carus",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Packet Processing and Optimization",
+      "Advanced Data Compression Techniques",
+      "Natural Language Processing Techniques",
+      "Video Coding and Compression Technologies"
+    ]
+  },
+  {
+    "name": "Emır Öztürk",
+    "title": "Prof. Dr.",
+    "university": "Trakya University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Data Compression Techniques",
+      "Advanced Database Systems and Queries",
+      "Advanced Steganography and Watermarking Techniques",
+      "Video Coding and Compression Technologies"
+    ]
+  },
+  {
+    "name": "Kemal Özkan",
+    "title": "Prof. Dr.",
+    "university": "Eskisehir Osmangazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Image and Signal Denoising Methods",
+      "Image Retrieval and Classification Techniques",
+      "Advanced Image Processing Techniques",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Hakan Çevıkalp",
+    "title": "Prof. Dr.",
+    "university": "Eskisehir Osmangazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Face and Expression Recognition",
+      "Advanced Neural Network Applications",
+      "Face recognition and analysis",
+      "Machine Learning and Data Classification",
+      "Advanced Image and Video Retrieval Techniques"
+    ]
+  },
+  {
+    "name": "Erol Seke",
+    "title": "Prof. Dr.",
+    "university": "Eskisehir Osmangazi University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Image Processing Techniques",
+      "Image and Signal Denoising Methods",
+      "Video Coding and Compression Technologies",
+      "Image Enhancement Techniques",
+      "Image and Video Quality Assessment"
+    ]
+  },
+  {
+    "name": "Zeynel Cebecí",
+    "title": "Prof. Dr.",
+    "university": "Cukurova University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Clustering Algorithms Research",
+      "Data Mining and Machine Learning Applications",
+      "Bayesian Methods and Mixture Models"
+    ]
+  },
+  {
+    "name": "Selma Ayşe Özel",
+    "title": "Prof. Dr.",
+    "university": "Cukurova University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Text and Document Classification Technologies",
+      "Information Retrieval and Search Behavior",
+      "Topic Modeling",
+      "Web Data Mining and Analysis",
+      "Sentiment Analysis and Opinion Mining"
+    ]
+  },
+  {
+    "name": "Umut Orhan",
+    "title": "Prof. Dr.",
+    "university": "Cukurova University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Gaze Tracking and Assistive Technology",
+      "Topic Modeling",
+      "Natural Language Processing Techniques",
+      "Emotion and Mood Recognition"
+    ]
+  },
+  {
+    "name": "Mustafa Oral",
+    "title": "Prof. Dr.",
+    "university": "Cukurova University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Evolutionary Algorithms and Applications",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Hayrullah Ayık",
+    "title": "Prof. Dr.",
+    "university": "Cukurova University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "semigroups and automata theory",
+      "Advanced Algebra and Logic"
+    ]
+  },
+  {
+    "name": "Cem Ünsalan",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Automated Road and Building Extraction",
+      "Advanced Neural Network Applications"
+    ]
+  },
+  {
+    "name": "Oğuz Bayat",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Communication Networks Research",
+      "Metaheuristic Optimization Algorithms Research",
+      "Error Correcting Code Techniques"
+    ]
+  },
+  {
+    "name": "Şebnem Baydere",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "IoT and Edge/Fog Computing",
+      "Context-Aware Activity Recognition Systems",
+      "Network Traffic and Congestion Control"
+    ]
+  },
+  {
+    "name": "Gürhan Küçük",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Parallel Computing and Optimization Techniques",
+      "Real-Time Systems Scheduling",
+      "Embedded Systems Design Techniques",
+      "Network Packet Processing and Optimization"
+    ]
+  },
+  {
+    "name": "Mert Özkaya",
+    "title": "Prof. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Software Engineering Methodologies",
+      "Model-Driven Software Engineering Techniques",
+      "Software Engineering Techniques and Practices",
+      "Formal Methods in Verification"
+    ]
+  },
+  {
+    "name": "Emin Erkan Korkmaz",
+    "title": "Doç. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Evolutionary Algorithms and Applications",
+      "Advanced Clustering Algorithms Research",
+      "Natural Language Processing Techniques",
+      "Neural Networks and Applications"
+    ]
+  },
+  {
+    "name": "Bekir Tevfik Akgün",
+    "title": "Doç. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Data Compression Techniques",
+      "Computer Graphics and Visualization Techniques",
+      "Advanced Data Storage Technologies"
+    ]
+  },
+  {
+    "name": "Onur Demir",
+    "title": "Doç. Dr.",
+    "university": "Yeditepe University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Network Packet Processing and Optimization",
+      "Network Security and Intrusion Detection",
+      "Security and Verification in Computing",
+      "Parallel Computing and Optimization Techniques",
+      "Network Traffic and Congestion Control"
+    ]
+  },
+  {
+    "name": "Md Baharul Islam",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Advanced Image Processing Techniques",
+      "Advanced Vision and Imaging",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Human Pose and Action Recognition"
+    ]
+  },
+  {
+    "name": "Adem Karahoca",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Data Mining and Machine Learning Applications",
+      "Usability and User Interface Design"
+    ]
+  },
+  {
+    "name": "Ömer Melih Gül",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Energy Efficient Wireless Sensor Networks",
+      "Age of Information Optimization"
+    ]
+  },
+  {
+    "name": "Fatih Kahraman",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Face and Expression Recognition",
+      "Face recognition and analysis"
+    ]
+  },
+  {
+    "name": "C. Okan Sakar",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Topic Modeling",
+      "Face and Expression Recognition"
+    ]
+  },
+  {
+    "name": "Yücel Batu Salman",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Usability and User Interface Design",
+      "User Authentication and Security Systems",
+      "Recommender Systems and Techniques"
+    ]
+  },
+  {
+    "name": "Süreyya Akyüz",
+    "title": "Prof. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Machine Learning and Data Classification",
+      "Stochastic Gradient Optimization Techniques",
+      "Data Mining and Machine Learning Applications",
+      "Machine Learning and Algorithms"
+    ]
+  },
+  {
+    "name": "Masum Shah Junayed",
+    "title": "Doç. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "AI in cancer detection",
+      "Medical Image Segmentation Techniques",
+      "Domain Adaptation and Few-Shot Learning"
+    ]
+  },
+  {
+    "name": "Tevfik Aytekin",
+    "title": "Doç. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Recommender Systems and Techniques",
+      "Information Retrieval and Search Behavior",
+      "Stochastic Gradient Optimization Techniques",
+      "Topic Modeling"
+    ]
+  },
+  {
+    "name": "Duygu Çakır",
+    "title": "Doç. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Face recognition and analysis",
+      "Emotion and Mood Recognition",
+      "Face and Expression Recognition",
+      "Advanced Neural Network Applications",
+      "Domain Adaptation and Few-Shot Learning"
+    ]
+  },
+  {
+    "name": "Yalçın Çekiç",
+    "title": "Doç. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Steganography and Watermarking Techniques",
+      "Advanced Data Compression Techniques",
+      "Digital Media Forensic Detection"
+    ]
+  },
+  {
+    "name": "Ece Gelal Soyak",
+    "title": "Doç. Dr.",
+    "university": "Bahcesehir University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Mobile Ad Hoc Networks",
+      "Wireless Networks and Protocols",
+      "Energy Efficient Wireless Sensor Networks"
+    ]
+  },
+  {
+    "name": "Nima Jafari Navimipour",
+    "title": "Prof. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Quantum-Dot Cellular Automata",
+      "Cloud Computing and Resource Management",
+      "Cellular Automata and Applications",
+      "Metaheuristic Optimization Algorithms Research",
+      "IoT and Edge/Fog Computing"
+    ]
+  },
+  {
+    "name": "E. Fatih Yetkin",
+    "title": "Prof. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Matrix Theory and Algorithms",
+      "Parallel Computing and Optimization Techniques",
+      "Numerical Methods and Algorithms",
+      "Distributed systems and fault tolerance"
+    ]
+  },
+  {
+    "name": "Arif Selçuk Öğrencı",
+    "title": "Doç. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Neural Networks and Applications",
+      "Anomaly Detection Techniques and Applications"
+    ]
+  },
+  {
+    "name": "Rahim Dehkharghani",
+    "title": "Doç. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Sentiment Analysis and Opinion Mining",
+      "Topic Modeling",
+      "Natural Language Processing Techniques",
+      "Metaheuristic Optimization Algorithms Research",
+      "Emotion and Mood Recognition"
+    ]
+  },
+  {
+    "name": "Hüseyin Fuat Alsan",
+    "title": "Doç. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Anomaly Detection Techniques and Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Multimodal Machine Learning Applications",
+      "Software System Performance and Reliability"
+    ]
+  },
+  {
+    "name": "Öznur Yaşar Diner",
+    "title": "Doç. Dr.",
+    "university": "Kadir Has University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Graph Theory Research",
+      "Complexity and Algorithms in Graphs",
+      "Graph Labeling and Dimension Problems"
+    ]
+  },
+  {
+    "name": "Refik Samet",
+    "title": "Prof. Dr.",
+    "university": "Ankara University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "AI in cancer detection",
+      "Network Security and Intrusion Detection"
+    ]
+  },
+  {
+    "name": "Erkan Bostancı",
+    "title": "Prof. Dr.",
+    "university": "Ankara University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Advanced Image and Video Retrieval Techniques",
+      "Image Retrieval and Classification Techniques",
+      "Augmented Reality Applications"
+    ]
+  },
+  {
+    "name": "Ö. Tolga Altınöz",
+    "title": "Prof. Dr.",
+    "university": "Ankara University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Metaheuristic Optimization Algorithms Research",
+      "Advanced Multi-Objective Optimization Algorithms",
+      "Evolutionary Algorithms and Applications"
+    ]
+  },
+  {
+    "name": "Oğuz Güngör",
+    "title": "Prof. Dr.",
+    "university": "Ankara University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Remote-Sensing Image Classification",
+      "Satellite Image Processing and Photogrammetry"
+    ]
+  },
+  {
+    "name": "Ensar Arif Sağbaş",
+    "title": "Doç. Dr.",
+    "university": "Mugla Sitki Kocman University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Context-Aware Activity Recognition Systems",
+      "Emotion and Mood Recognition"
+    ]
+  },
+  {
+    "name": "Sedat Atmaca",
+    "title": "Doç. Dr.",
+    "university": "Mugla Sitki Kocman University",
+    "department": "Bilgisayar Mühendisliği",
+    "topics": [
+      "Wireless Networks and Protocols",
+      "Energy Efficient Wireless Sensor Networks",
+      "Wireless Communication Networks Research",
+      "Cognitive Radio Networks and Spectrum Sensing"
+    ]
+  }
+]
