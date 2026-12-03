@@ -1,117 +1,394 @@
 name,title,university,department,topics
-Prof. Dr. Ahmet Kaya,Prof. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Computer Vision
-Doç. Dr. Selin Doğan,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Machine Learning;Data Mining
-Dr. Öğr. Üyesi Mehmet Şen,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Cryptography;Computer Networks
-Dr. Öğr. Üyesi Emre Öztürk,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Embedded Systems;Internet of Things
-Doç. Dr. Ayşe Gündüz,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Cloud Computing;Distributed Systems
-Prof. Dr. Halil Altun,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Computer Vision;Robotics
-Prof. Dr. Pınar Karagöz,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Machine Learning;Database Systems
-Doç. Dr. Sinan Kalkan,Doç. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Computer Vision;Cognitive Systems
-Dr. Öğr. Üyesi Pelin Angın,Dr. Öğr. Üyesi,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Cloud Computing;Cyber Security;Internet of Things
-Prof. Dr. Zehra Çataltepe,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Artificial Intelligence;Bioinformatics
-Prof. Dr. Berk Canberk,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Internet of Things;Wireless Sensor Networks
-Doç. Dr. Gökhan İnce,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Human-Computer Interaction;Robotics;Computer Graphics
-Dr. Öğr. Üyesi Yusuf Yaslan,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Deep Learning;Signal Processing
-Prof. Dr. Cem Ersoy,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Internet of Things
-Prof. Dr. Lale Akarun,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Human-Computer Interaction;Image Processing
-Doç. Dr. Suzan Üsküdarlı,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Social Network Analysis;Semantic Web
-Dr. Öğr. Üyesi Arzucan Özgür,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Bioinformatics;Machine Learning
-Prof. Dr. Nizamettin Aydın,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Signal Processing;Data Mining
-Prof. Dr. Banu Diri,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Artificial Intelligence;Machine Learning
-Doç. Dr. Mehmet Fatih Amasyalı,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Data Mining
-Dr. Öğr. Üyesi Sırma Yavuz,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Artificial Intelligence;Embedded Systems
-Prof. Dr. İlyas Çiçekli,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Information Retrieval;Machine Learning
-Prof. Dr. Erkut Erdem,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Deep Learning;Image Processing
-Doç. Dr. Aykut Erdem,Doç. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Computer Graphics
-Dr. Öğr. Üyesi Adnan Özsoy,Dr. Öğr. Üyesi,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;Cloud Computing;High Performance Computing
-Prof. Dr. Özgür Ulusoy,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Database Systems;Information Retrieval;Big Data
-Prof. Dr. Cevdet Aykanat,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;High Performance Computing;Graph Algorithms
-Doç. Dr. Çiğdem Gündüz Demir,Doç. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Medical Image Processing;Machine Learning
-Dr. Öğr. Üyesi Hamdi Dibeklioğlu,Dr. Öğr. Üyesi,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Human-Computer Interaction;Computer Vision;Deep Learning
-Prof. Dr. Deniz Yuret,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing;Deep Learning;Artificial Intelligence
-Prof. Dr. Attila Gürsoy,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Parallel Computing;Computational Biology
-Doç. Dr. Didem Gözüpek,Doç. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Graph Algorithms;Wireless Communications
-Dr. Öğr. Üyesi Fatma Güney,Dr. Öğr. Üyesi,Koç Üniversitesi,Bilgisayar Mühendisliği,Autonomous Vehicles;Computer Vision;Deep Learning
-Prof. Dr. Berrin Yanıkoğlu,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Pattern Recognition
-Prof. Dr. Erkay Savaş,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Cryptography;Cyber Security;Embedded Systems
-Doç. Dr. Kamer Kaya,Doç. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,High Performance Computing;Graph Algorithms;Parallel Computing
-Dr. Öğr. Üyesi Öznur Özkasap,Dr. Öğr. Üyesi,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Distributed Systems;Cloud Computing;Peer-to-Peer Networks
-Prof. Dr. Yusuf Sinan Akgül,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Human-Computer Interaction;Machine Learning
-Prof. Dr. Erkan Zergeroğlu,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Control Systems;Embedded Systems
-Doç. Dr. Alp Arslan Bayrakçı,Doç. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Embedded Systems;Hardware Security
-Dr. Öğr. Üyesi Hasari Çelebi,Dr. Öğr. Üyesi,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Wireless Communications;Computer Networks;Cognitive Radio
-Prof. Dr. Aylin Kantarcı,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cloud Computing;Distributed Systems
-Prof. Dr. Rıza Cenk Erdur,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Software Engineering;Multi-Agent Systems
-Doç. Dr. Murat Osman Ünalır,Doç. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Artificial Intelligence;Formal Methods
-Prof. Dr. Alp Kut,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Database Systems;Data Mining;Information Retrieval
-Prof. Dr. Adil Alpkoçak,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Information Retrieval;Multimedia Systems;Data Mining
-Doç. Dr. Derya Birant,Doç. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Machine Learning;Big Data
-Prof. Dr. Şeref Sağıroğlu,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Big Data;Artificial Intelligence
-Prof. Dr. M. Ali Akcayol,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Machine Learning;Computer Networks
-Doç. Dr. Uraz Yavanboğlu,Doç. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Artificial Intelligence;Data Science
-Prof. Dr. Haluk Rahmi Topçuoğlu,Prof. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing;Evolutionary Algorithms;Cloud Computing
-Prof. Dr. Ömer Korçak,Prof. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Internet of Things;Distributed Systems
-Doç. Dr. Ali Haydar Özer,Doç. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Data Mining;Machine Learning
-Prof. Dr. Refik Samet,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Computer Graphics;Image Processing;Cyber Security
-Doç. Dr. Erdoğan Doğdu,Doç. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Big Data;Database Systems;Data Science
-Dr. Öğr. Üyesi Derya Yiltas,Dr. Öğr. Üyesi,Ankara Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Cloud Computing;Internet of Things
-Prof. Dr. Oğuz Ergin,Prof. Dr.,TOBB ETÜ,Bilgisayar Mühendisliği,Computer Architecture;Embedded Systems;Hardware Security
-Doç. Dr. Alper Özpınar,Doç. Dr.,TOBB ETÜ,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Internet of Things
-Dr. Öğr. Üyesi Berkay Aydin,Dr. Öğr. Üyesi,TOBB ETÜ,Bilgisayar Mühendisliği,Big Data;Spatial Data Analysis;Data Mining
-Prof. Dr. Uğur Erkan,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Cyber Security;Machine Learning
-Doç. Dr. Mustafa Uçar,Doç. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Robotics;Computer Networks
-Dr. Öğr. Üyesi Zekeriya Tüfekci,Dr. Öğr. Üyesi,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Speech Processing;Natural Language Processing;Pattern Recognition
-Prof. Dr. Vasif Nabiyev,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Algorithms;Computer Graphics
-Doç. Dr. Tuğrul Çavdar,Doç. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Cyber Security
-Dr. Öğr. Üyesi Bekir Dizdaroğlu,Dr. Öğr. Üyesi,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Machine Learning;Computer Vision
-Prof. Dr. Derviş Karaboğa,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Swarm Intelligence;Optimization
-Prof. Dr. Celal Öztürk,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Swarm Intelligence;Artificial Intelligence;Data Mining
-Doç. Dr. Alper Baştürk,Doç. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Image Processing;Deep Learning
-Prof. Dr. Ümit Deniz Uluşar,Prof. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Signal Processing;Bioinformatics
-Doç. Dr. Melike Şah,Doç. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;Artificial Intelligence;Computer Vision
-Dr. Öğr. Üyesi Fatih Tosun,Dr. Öğr. Üyesi,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Computer Networks;Cryptography
-Prof. Dr. Nejat Yumuşak,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Fuzzy Logic;Data Mining
-Prof. Dr. Ahmet Zengin,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
-Doç. Dr. Devrim Akgün,Doç. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Signal Processing
-Prof. Dr. Yaşar Becerikli,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Robotics;Artificial Intelligence;Neural Networks
-Prof. Dr. Kerem Küçük,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Internet of Things;Wireless Sensor Networks;Cloud Computing
-Doç. Dr. Suhap Şahin,Doç. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Computer Architecture;Robotics
-Prof. Dr. Kadir Kılıç,Prof. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Decision Support Systems;Data Mining;Artificial Intelligence
-Doç. Dr. Kemal Özkan,Doç. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;Pattern Recognition
-Dr. Öğr. Üyesi Metin Özkan,Dr. Öğr. Üyesi,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Web Technologies;Database Systems
-Prof. Dr. Alper Bilge,Prof. Dr.,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems;Data Mining;Machine Learning
-Doç. Dr. Serkan Günal,Doç. Dr.,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Pattern Recognition;Machine Learning;Biometrics
-Dr. Öğr. Üyesi Cihan Kaleli,Dr. Öğr. Üyesi,Anadolu Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems;Privacy;Data Mining
-Prof. Dr. Haluk Gümüşkaya,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Engineering;Parallel Computing;Distributed Systems
-Doç. Dr. Tolga Ayav,Doç. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Testing;Formal Methods;Embedded Systems
-Dr. Öğr. Üyesi Nesli Erdoğmuş,Dr. Öğr. Üyesi,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Computer Vision;Machine Learning;Biometrics
-Prof. Dr. Hasan Dağ,Prof. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Big Data;Data Science;Cloud Computing
-Doç. Dr. Taner Arsan,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
-Dr. Öğr. Üyesi Tamer Dağ,Dr. Öğr. Üyesi,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks;Telecommunications;Computer Networks
-Prof. Dr. Reha Civanlar,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Processing;Computer Networks;Multimedia Systems
-Prof. Dr. H. Fatih Uğurdağ,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,VLSI Design;Computer Architecture;Embedded Systems
-Doç. Dr. Furkan Kıraç,Doç. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Computer Vision;Robotics
-Prof. Dr. Şebnem Baydere,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Wireless Sensor Networks;Internet of Things
-Doç. Dr. Ender Özcan,Doç. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Metaheuristics;Artificial Intelligence;Scheduling Algorithms
-Dr. Öğr. Üyesi Onur Demir,Dr. Öğr. Üyesi,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Hardware Security;Cloud Computing
-Prof. Dr. Adem Karahoca,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Software Engineering;Artificial Intelligence
-Doç. Dr. Tufan Kumbasar,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic;Control Systems;Robotics
-Dr. Öğr. Üyesi Fatih Kahraman,Dr. Öğr. Üyesi,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Biometrics;Machine Learning
-Prof. Dr. Dursun Ekmekçi,Prof. Dr.,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Software Engineering;Database Systems;Computer Networks
-Doç. Dr. Zeki Özen,Doç. Dr.,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Cyber Security;Cryptography;Network Security
-Dr. Öğr. Üyesi Muhammed Ali Aydın,Dr. Öğr. Üyesi,İstanbul Üniversitesi-Cerrahpaşa,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Blockchain
-Prof. Dr. Gıyasettin Özcan,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Machine Learning;Deep Learning
-Doç. Dr. Berk Zümray,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Cloud Computing
-Dr. Öğr. Üyesi M. Fatih Talu,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;Biometrics
-Prof. Dr. Sezai Tokat,Prof. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Control Systems;Artificial Intelligence;Neural Networks
-Doç. Dr. Serdar Solak,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Image Processing;Data Mining
-Dr. Öğr. Üyesi Arda Yılmaz,Dr. Öğr. Üyesi,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Robotics;Embedded Systems;Computer Vision
-Prof. Dr. Fatih Başçiftçi,Prof. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems;Microprocessors;Robotics
-Doç. Dr. Şakir Taşdemir,Doç. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Expert Systems;Image Processing
-Dr. Öğr. Üyesi Murat Köseoğlu,Dr. Öğr. Üyesi,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Software Engineering
-Prof. Dr. Asaf Varol,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Digital Forensics;Software Engineering
-Prof. Dr. Sengül Doğan,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Bioinformatics;Signal Processing
-Doç. Dr. Türker Tuncer,Doç. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Cryptography;Information Security;Deep Learning
-Prof. Dr. Bülent Çavuşoğlu,Prof. Dr.,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Parallel Computing;VLSI Design
-Doç. Dr. Cahit Karakuş,Doç. Dr.,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Internet of Things
-Dr. Öğr. Üyesi Kenan Karagöz,Dr. Öğr. Üyesi,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Data Mining;Natural Language Processing
+Ahmet Oğuz Akyüz,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Enhancement Techniques;Computer Graphics and Visualization Techniques;Image and Video Quality Assessment;Color Science and Applications;Advanced Image Processing Techniques
+Ferda Nur Alpaslan,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Team Dynamics and Performance;Software Engineering Techniques and Practices;Online and Blended Learning;Neural Networks and Applications;Topic Modeling
+İsmail Sengör Altıngövde,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Information Retrieval and Search Behavior;Algorithms and Data Compression;Recommender Systems and Techniques;Web Data Mining and Analysis;Advanced Database Systems and Queries
+Ahmet Coşar,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Database Systems and Queries;Metaheuristic Optimization Algorithms Research;Data Management and Algorithms;Energy Efficient Wireless Sensor Networks;Scheduling and Optimization Algorithms
+Sinan Kalkan,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Advanced Vision and Imaging;Robot Manipulation and Learning;Advanced Image and Video Retrieval Techniques;Image Retrieval and Classification Techniques
+Pınar Karagöz,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Recommender Systems and Techniques;Data Mining Algorithms and Applications;Sentiment Analysis and Opinion Mining;Information Retrieval and Search Behavior
+Nihan Kesim Çiçekli,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Semantic Web and Ontologies;Recommender Systems and Techniques;Video Analysis and Summarization;AI-based Problem Solving and Planning;Service-Oriented Architecture and Web Services
+Murat Manguoğlu,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Matrix Theory and Algorithms;Parallel Computing and Optimization Techniques;Advanced Numerical Methods in Computational Mathematics;Advanced Optimization Algorithms Research;Computational Fluid Dynamics and Aerodynamics
+Ertan Onur,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Mobile Ad Hoc Networks;Security in Wireless Sensor Networks;Advanced Wireless Network Optimization;Wireless Networks and Protocols
+Faruk Polat,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Reinforcement Learning in Robotics;AI-based Problem Solving and Planning;Artificial Intelligence in Games;Robotic Path Planning Algorithms;Gene Regulatory Network Analysis
+Erol Şahin,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Modular Robots and Swarm Intelligence;Distributed Control Multi-Agent Systems;Robot Manipulation and Learning;Embodied and Extended Cognition;Metaheuristic Optimization Algorithms Research
+Uluç Saranlı,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotic Locomotion and Control;Control and Dynamics of Mobile Robots;Robotic Mechanisms and Dynamics;Prosthetics and Rehabilitation Robotics;Dynamics and Control of Mechanical Systems
+Okan Topçu,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Simulation Techniques and Applications;Simulation and Modeling Applications;Modeling and Simulation Systems;Model-Driven Software Engineering Techniques;Multi-Agent Systems and Negotiation
+İsmail Hakkı Toroslu,Prof. Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining Algorithms and Applications;Advanced Database Systems and Queries;Recommender Systems and Techniques;Information Retrieval and Search Behavior;Web Data Mining and Analysis
+Yurdusev Yakup Akan,Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Distributed Control Multi-Agent Systems;Antenna Design and Optimization;Vehicle Routing Optimization Methods;Advanced Multi-Objective Optimization Algorithms
+Onur Tolga Şehitoğlu,Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,"Teaching and Learning Programming;Syntax, Semantics, Linguistic Variation;Natural Language Processing Techniques;Logic, programming, and type systems;Metaheuristic Optimization Algorithms Research"
+Cevat Şener,Dr.,Orta Doğu Teknik Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Scientific Computing and Data Management;Parallel Computing and Optimization Techniques;Cloud Computing and Resource Management;Software Engineering Techniques and Practices
+Abdül Halim Zaim,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Cyber Security;Artificial Intelligence;Internet of Things;Satellite Networks;Optical Networks
+Burak Berk Üstündağ,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Signal Processing;Predictive Modeling;Agricultural Informatics
+Deniz Turgay Altılar,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Parallel and Distributed Computing;Real-Time Computing;Sensor Networks;Vehicular Networks
+Hacı Ali Mantar,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Blok Zincir;Software-Defined Networking;Computer Security
+Hazım Kemal Ekenel,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;Machine Learning;Deep Learning
+Mehmet Keskinöz,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Science;Deep Learning;Biometrics;Financial AI
+Mustafa Ersel Kamaşak,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Signal Processing;Biomedical Engineering
+Nizamettin Aydın,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Health Informatics;Computer Hardware and VLSI;Artificial Intelligence
+Tolga Ovatman,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Edge Computing;Automata and State Machines;Formal Verification
+Uluğ Bayazıt,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Deep Learning;Computer Vision;Computer Graphics
+Şerif Bahtiyar,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Security;Mahremiyet;Financial AI;Trust Management
+Ali Çakmak,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Bioinformatics;Health Informatics;Machine Learning;Data Science
+Ayşe Tosun Kühn,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Data Mining;Software Testing and Quality
+Feza Buzluca,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Software Testing and Quality
+Gökhan İnce,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Artificial Intelligence;Human-Computer Interaction;Wearable Computing
+Gökhan Seçinti,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Ad Hoc Networks;Wireless Communications;Software-Defined Networking;UAV Networks
+İlkay Öksüz,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Medical Image Analysis;Time Series Analysis;Computer Vision
+Mehmet Baysan,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Science;Bioinformatics;Klinik Genomik;Health Informatics
+Yusuf Yaslan,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Data Science;Deep Learning;Recommender Systems
+Ayşe Yılmazer,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,GPGPU Hesaplama;Computer Architecture;Hardware Acceleration;Parallel Computing
+Mehmet Tahir Sandıkkaya,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Computer Security;Cryptography;Computer Networks
+Sanem Kabadayı,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Sensor Networks;Ubiquitous Computing;Wireless Communications
+Yavuz Köroğlu,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Testing and Quality
+Yusuf Hüseyin Şahin,Dr. Öğr. Üyesi,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,3D Computer Vision;Deep Learning;Medical Image Analysis
+Arda İnceoğlu,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics;Deep Learning;Computer Vision
+Dilara Torunoğlu-Selamet,Öğr. Gör.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing
+Muhammet Alkan,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Science;Deep Learning;Health Informatics
+Erke Arıbaş,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Blood properties and coagulation;Elasticity and Material Modeling;Cardiovascular Health and Disease Prevention;Aerospace and Aviation Technology;Advanced Neural Network Applications
+Evren Dağlarlı,Doç. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,"Social Robot Interaction and HRI;Psychiatry, Mental Health, Neuroscience;AI-based Problem Solving and Planning;Prosthetics and Rehabilitation Robotics;Control and Dynamics of Mobile Robots"
+Berfin Kalay,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Quantum Mechanics and Applications;Spectral Theory in Mathematical Physics;Quantum chaos and dynamical systems;Mathematical functions and polynomials;Mathematical Approximation and Integration
+Doğu Sırt,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Research;IoT and Edge/Fog Computing;Software Engineering Techniques and Practices;Computer Graphics and Visualization Techniques;Advanced Software Engineering Methodologies
+Ömer Özyıldırım,Öğr. Gör. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Arsenic contamination and mitigation;Extraction and Separation Processes;Advanced Chemical Physics Studies;Food Drying and Modeling;Metal Extraction and Bioleaching
+Eşref Adalı,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,"Natural Language Processing Techniques;Topic Modeling;Syntax, Semantics, Linguistic Variation;Turkic and Altaic Linguistics;Speech and dialogue systems"
+Ahmet Hamdi Kayran,Prof. Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Adaptive Filtering Techniques;Digital Filter Design and Implementation;Control Systems and Identification;Statistical and numerical algorithms;Cooperative Communication and Network Coding
+Ethem Utku Aktaş,Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Research;Software Engineering Techniques and Practices;Text and Document Classification Technologies;Software System Performance and Reliability;Software Testing and Debugging Techniques
+Burak Sağlam,Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,"Urinary Bladder and Prostate Research;Sexual function and dysfunction studies;Urological Disorders and Treatments;Prostate Cancer Diagnosis and Treatment;Cardiac, Anesthesia and Surgical Outcomes"
+Alper Almelek,Dr.,İstanbul Teknik Üniversitesi,Bilgisayar Mühendisliği,Neural and Behavioral Psychology Studies;Neural dynamics and brain function;Creativity in Education and Neuroscience
+Lale Akarun,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Hand Gesture Recognition Systems;Face recognition and analysis;Face and Expression Recognition;Human Pose and Action Recognition;Biometric Identification and Security
+Alican Akman,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Music and Audio Processing;Explainable Artificial Intelligence (XAI);Speech Recognition and Synthesis;COVID-19 diagnosis using AI;3D Shape Modeling and Analysis
+Fatih Alagöz,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Satellite Communication Systems;Advanced Wireless Network Optimization;Cognitive Radio Networks and Spectrum Sensing;Network Traffic and Congestion Control;Software-Defined Networks and 5G
+Şefik Şuayb Arslan,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Advanced Data Storage Technologies;Error Correcting Code Techniques;Blockchain Technology Applications and Security;Coding theory and cryptography;Blockchain Technology in Education and Learning
+İnci Baytaş,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence in Healthcare;Machine Learning in Healthcare;Adversarial Robustness in Machine Learning;Dementia and Cognitive Impairment Research;Advanced Neural Network Applications
+Cem Ersoy,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Security in Wireless Sensor Networks;Context-Aware Activity Recognition Systems;Mobile Ad Hoc Networks;Network Traffic and Congestion Control
+Berk Gökberk,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Face recognition and analysis;Face and Expression Recognition;Biometric Identification and Security;Face Recognition and Perception;3D Shape Modeling and Analysis
+Muhammed Göleç,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Cloud Computing and Resource Management;IoT and Edge/Fog Computing;Energy Efficiency in Computing;Internet of Things and AI;Blockchain Technology Applications and Security
+Tunga Güngör,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Natural Language Processing Techniques;Topic Modeling;Speech and dialogue systems;Syntax, Semantics, Linguistic Variation;Advanced Text Analysis Techniques"
+Fikret Gürgen,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence in Healthcare;Neural Networks and Applications;Speech Recognition and Synthesis;Speech and Audio Processing;Pregnancy and preeclampsia studies
+Atay Özgövde,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,IoT and Edge/Fog Computing;Energy Efficient Wireless Sensor Networks;Software-Defined Networks and 5G;Energy Efficiency in Computing;Wireless Sensor Networks for Data Analysis
+Arzucan Özgür,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Biomedical Text Mining and Ontologies;Topic Modeling;Natural Language Processing Techniques;Bioinformatics and Genomic Networks;Sentiment Analysis and Opinion Mining
+Can Özturan,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Blockchain Technology Applications and Security;Distributed and Parallel Computing Systems;Computational Geometry and Mesh Generation;Cloud Computing and Resource Management
+Alper Şen,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Supply Chain and Inventory Management;Consumer Market Behavior and Pricing;Sustainable Supply Chain Management;Merger and Competition Analysis;Advanced Queuing Theory Analysis
+Mehmet Hüseyin Temel,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Cryptography and Data Security;Quantum Information and Cryptography;Quantum Computing Algorithms and Architecture;Cryptographic Implementations and Security;Cryptography and Residue Arithmetic
+Tuna Tuğcu,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Molecular Communication and Nanonetworks;DNA and Biological Computing;Optical Wireless Communication Technologies;Cognitive Radio Networks and Spectrum Sensing;Advanced Wireless Network Optimization
+Mehmet Turan,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Robotics and Sensor-Based Localization;Soft Robotics and Applications;Advanced Vision and Imaging;AI in cancer detection;Artificial Intelligence in Healthcare and Education
+Doğan Ulus,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Formal Methods in Verification;semigroups and automata theory;Logic, Reasoning, and Knowledge;Petri Nets in System Modeling;Logic, programming, and type systems"
+Suzan Üsküdarlı,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Topic Modeling;Natural Language Processing Techniques;Semantic Web and Ontologies;Logic, programming, and type systems;Model-Driven Software Engineering Techniques"
+Birkan Yılmaz,Dr. Öğr. Üyesi,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Molecular Communication and Nanonetworks;Optical Wireless Communication Technologies;DNA and Biological Computing;Cognitive Radio Networks and Spectrum Sensing;MIMO-OFDM Transmission and Space-Time Coding
+Arda Yurdakul,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems Design Techniques;VLSI and FPGA Design Techniques;Embedded Systems and FPGA Applications;Parallel Computing and Optimization Techniques;Digital Filter Design and Implementation
+Oğuz Tosun,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Distributed systems and fault tolerance;Radiation Effects in Electronics;Robotics and Sensor-Based Localization;Computer Graphics and Visualization Techniques
+Ayşe Başar,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Research;Software Engineering Techniques and Practices;Software Reliability and Analysis Research;Software Testing and Debugging Techniques;Advanced Software Engineering Methodologies
+Ali Taylan Cemgil,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Music and Audio Processing;Speech and Audio Processing;Music Technology and Sound Studies;Tensor decomposition and applications;Markov Chains and Monte Carlo Methods
+Albert Ali Salah,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Face recognition and analysis;Face and Expression Recognition;Context-Aware Activity Recognition Systems;Human Pose and Action Recognition
+Emre Uğur,Doç. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Reinforcement Learning in Robotics;Robot Manipulation and Learning;Embodied and Extended Cognition;AI-based Problem Solving and Planning;Social Robot Interaction and HRI
+Pınar Yolum,Prof. Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Multi-Agent Systems and Negotiation;Access Control and Trust;Privacy, Security, and Data Protection;Logic, Reasoning, and Knowledge;Service-Oriented Architecture and Web Services"
+Didem Gündoğdu,Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,Human Mobility and Location-Based Analysis;Personality Traits and Psychology;Animal Behavior and Reproduction;Social Media and Politics;Personality Disorders and Psychopathology
+Onur Güngör,Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Natural Language Processing Techniques;Topic Modeling;Handwritten Text Recognition Techniques;Multimodal Machine Learning Applications;Syntax, Semantics, Linguistic Variation"
+Çağatay Sönmez,Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,IoT and Edge/Fog Computing;Cloud Computing and Resource Management;Energy Efficiency in Computing;Energy Efficient Wireless Sensor Networks;Network Traffic and Congestion Control
+Can Tunca,Dr.,Boğaziçi Üniversitesi,Bilgisayar Mühendisliği,"Energy Efficient Wireless Sensor Networks;Context-Aware Activity Recognition Systems;Gait Recognition and Analysis;Balance, Gait, and Falls Prevention;Mobile Ad Hoc Networks"
+Haydar ÖZKAN,Prof. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Image Processing;Signal Processing;Biomedical Engineering
+Turgay Tugay BİLGİN,Prof. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Intelligent Systems;Data Mining;Cognitive Computing
+Erdem YAVUZ,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Cryptography;Speech Recognition;Biomedical Signal Processing
+Ergün GÜMÜŞ,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Pattern Recognition;Image Processing;Bioinformatics
+İzzet Fatih ŞENTÜRK,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Internet of Things;Edge Computing;Game AI;Cloud Computing
+Kubilay DEMİR,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Artificial Intelligence;Reinforcement Learning;Robotics
+Mustafa Özgür CİNGİZ,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Large Language Models;Bioinformatics;Software Engineering
+Volkan ALTUNTAŞ,Doç. Dr.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Industry 4.0;Software Engineering;Bioinformatics
+Ahmet KAŞİF,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Internet of Things;Cyber Security;Time Series Analysis
+Seçkin YILMAZ,Dr. Öğr. Üyesi,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Pattern Recognition;Natural Language Processing;Adli Bilimler-Kriminalistik
+Abdulkadir KORKMAZ,Öğr. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Deep Learning;Federated Learning;Large Language Models
+Esma İBİŞ,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Deep Learning;Image Processing;Computer Vision
+Ahmet METİN,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Large Language Models;Industry 4.0;Time Series Analysis
+Hasibe CANDAN KADEM,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Machine Learning;Biyoenformatik;Data Science
+Mehmet Cüneyt ÖZBALCI,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Machine Learning;Artificial Intelligence;Deep Learning
+Muhammed Ömer Faruk SELVİ,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Procedural Generation;Neural Networks;Generative Models;Computer Graphics
+Sena DİKİCİ,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Deep Learning;Machine Learning;Data Science;Artificial Intelligence
+Şeyma DOĞRU,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Deep Learning;Medical Image Analysis;Image Processing
+Yusuf KAYIPMAZ,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Artificial Intelligence;Deep Learning;Image Processing;Machine Learning
+Zeynep BARUT,Arş. Gör.,Bursa Teknik Üniversitesi,Bilgisayar Mühendisliği,Data Mining;Deep Learning;Machine Learning
+İbrahim Arpacı,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,"Technology Adoption and User Behaviour;Impact of Technology on Adolescents;Privacy, Security, and Data Protection;Information and Cyber Security;Artificial Intelligence in Education"
+Pınar Kırcı,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Network Traffic and Congestion Control;Artificial Intelligence in Healthcare;Advanced Optical Network Technologies;Internet of Things and AI;IoT and Edge/Fog Computing
+Ahmet Emir Dirik,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Digital Media Forensic Detection;Advanced Steganography and Watermarking Techniques;Image and Video Quality Assessment;Machine Fault Diagnosis Techniques;Digital and Cyber Forensics
+Metin Bilgin,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Advanced Proteomics Techniques and Applications;Advanced Biosensing Techniques and Applications;Fungal and yeast genetics research;Bioinformatics and Genomic Networks
+Murtaza Cicioğlu,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,"Software-Defined Networks and 5G;Wireless Body Area Networks;Cognitive Radio Networks and Spectrum Sensing;Energy Efficient Wireless Sensor Networks;IPv6, Mobility, Handover, Networks, Security"
+Gıyasettin Özcan,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Concrete and Cement Materials Research;Innovative concrete reinforcement materials;Metaheuristic Optimization Algorithms Research;Algorithms and Data Compression;Genomics and Phylogenetic Studies
+Ceyda Nur Öztürk,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Medical Image Segmentation Techniques;Medical Imaging and Analysis;EEG and Brain-Computer Interfaces;Image and Object Detection Techniques;Robotics and Sensor-Based Localization
+Koray Aki,Öğr. Gör.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Autonomous Vehicle Technology and Safety;Advanced Neural Network Applications;Reinforcement Learning in Robotics;Generative Adversarial Networks and Image Synthesis;Smart Agriculture and AI
+Kemal Fidanboylu,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Advanced Fiber Optic Sensors;Microwave Engineering and Waveguides;Microwave and Dielectric Measurement Techniques;Photonic Crystal and Fiber Optics;Electromagnetic Simulation and Numerical Methods
+Savaş Takan,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;VLSI and Analog Circuit Testing;Formal Methods in Verification;Blockchain Technology Applications and Security;Advanced Proteomics Techniques and Applications
+Cengiz Toğay,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Advanced Software Engineering Methodologies;Network Security and Intrusion Detection;Software Engineering Techniques and Practices;Model-Driven Software Engineering Techniques;Advanced Authentication Protocols Security
+Oğuzhan Topsakal,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Nasal Surgery and Airway Studies;Face recognition and analysis;Orthodontics and Dentofacial Orthopedics;Machine Learning and Data Classification;Software Engineering Research
+Ahmet Karaküçük,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;Digital Media Forensic Detection;Image and Video Quality Assessment;Digital and Cyber Forensics;Wind Energy Research and Development
+Yiğit Çağatay Kuyu,Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Digital Filter Design and Implementation;Advanced Adaptive Filtering Techniques;Evolutionary Algorithms and Applications;Advanced Multi-Objective Optimization Algorithms
+Nebi Seren,Dr. Öğr. Üyesi,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Digital Marketing and Social Media;Sentiment Analysis and Opinion Mining;Marketing and Advertising Strategies;scientometrics and bibliometrics research;Consumer Behavior in Brand Consumption and Identification
+Erkan Egeli,Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Multi-Criteria Decision Making;Fuzzy Logic and Control Systems;Data Quality and Management;Embedded Systems and FPGA Design;Embedded Systems and FPGA Applications
+Sibel Kuzgun Akın,Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,"Monetary Policy and Economic Impact;Banking stability, regulation, efficiency;Stock Market Forecasting Methods;Forecasting Techniques and Applications;Economic theories and models"
+Volkan Akkuş,Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Usability and User Interface Design;Advanced Software Engineering Methodologies
+Ersen Yılmaz,Doç. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic and Control Systems;Control Systems and Identification;Statistical and numerical algorithms;Advanced Neural Network Applications;Fault Detection and Control Systems
+Fahri Vatansever,Prof. Dr.,Bursa Uludağ Üniversitesi,Bilgisayar Mühendisliği,Experimental Learning in Engineering;Metaheuristic Optimization Algorithms Research;Power Quality and Harmonics;Advanced Electrical Measurement Techniques;Advanced Control Systems Design
+Sanem Arslan Yılmaz,Dr. Öğr. Üyesi,Marmara Üniversitesi,Bilgisayar Mühendisliği,Distributed systems and fault tolerance;Parallel Computing and Optimization Techniques;Radiation Effects in Electronics;Software Testing and Debugging Techniques;Real-Time Systems Scheduling
+Mehmet Kadir Baran,Dr. Öğr. Üyesi,Marmara Üniversitesi,Bilgisayar Mühendisliği,"Reinforcement Learning in Robotics;Innovative Teaching and Learning Methods;Artificial Intelligence in Games;Psychology of Development and Education;Education, Psychology, and Social Research"
+Betül Boz,Doç. Dr.,Marmara Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Evolutionary Algorithms and Applications;Constraint Satisfaction and Optimization;Parallel Computing and Optimization Techniques;Cloud Computing and Resource Management
+Kamil Erdayandı,Dr. Öğr. Üyesi,Marmara Üniversitesi,Bilgisayar Mühendisliği,Blockchain Technology Applications and Security;Smart Grid Energy Management;Cryptography and Data Security;Video Coding and Compression Technologies;Embedded Systems Design Techniques
+Ahmet Murat Özbayoğlu,Prof. Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Computer Vision;Image Processing;Biometrics;Financial AI;Neural Networks;Artificial Intelligence;Machine Learning;Pattern Recognition
+Ali Aydın Selçuk,Prof. Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Network Security;Cryptography;Cloud Security;Trust Management;Secure Multi-Party Computation
+Ayşe Mutlu Derya,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Game Theory;Social Choice Theory;Mechanism Design;Network Games
+Bahaeddin ERAVCI,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Data Science;Artificial Intelligence;Health Informatics
+Betül Atalay Satoğlu,Prof. Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Computational Geometry;Mesh Generation;Computer Graphics
+Buğra Çaşkurlu,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Algorithm Design and Analysis;Algorithmic Game Theory;Network Design;Computer Security;Optimization Algorithms;Graph Theory
+Burçin Çakır,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Hardware Security;Hardware Acceleration
+Çiğdem Avcı,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Software Engineering;Cyber Security;Explainable AI;Safety-Critical Systems;Software Testing and Quality
+Kemal Bıçakcı,Prof. Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Cyber Security;Artificial Intelligence
+Mehmet Burak Akgün,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Network Science;Graph Neural Networks;Artificial Intelligence;Distributed Machine Learning;Big Data Analytics;Parallel and Distributed Computing
+Oğuz Ergin,Prof. Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Computer Architecture;Fault Tolerance and Reliability;Embedded Systems;Low-Power Computing;Computer Hardware and VLSI
+Semih Yumuşak,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Semantic Web;bilgi grafikleri;Natural Language Processing;Large Language Models;Health Informatics
+Shadi Bikas,Dr.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Computer Networks;Optimization Algorithms;Machine Learning;Deep Learning
+Toygar Akgün,Dr. Öğr. Üyesi,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Image Processing;Computer Vision;GPGPU;Machine Learning;Deep Learning
+Uğur Şahin,Arş. Gör.,TOBB Ekonomi ve Teknoloji Üniversitesi,Bilgisayar Mühendisliği,Machine Learning;Financial AI;Algorithm Design and Analysis
+Yusuf Sinan AKGÜL,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Medical Image Segmentation Techniques;Advanced Vision and Imaging;Advanced Neural Network Applications;Topic Modeling;Medical Imaging and Analysis
+Hasari ÇELEBİ,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Cognitive Radio Networks and Spectrum Sensing;Indoor and Outdoor Localization Technologies;Radar Systems and Signal Processing;Wireless Communication Networks Research;Cooperative Communication and Network Coding
+Mehmet GÖKTÜRK,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Usability and User Interface Design;Software Engineering Techniques and Practices;Interactive and Immersive Displays;Data Visualization and Analytics;Open Source Software Innovations
+Didem GÖZÜPEK,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Graph Theory Research;Complexity and Algorithms in Graphs;Graph Labeling and Dimension Problems;Advanced Wireless Network Optimization;Cognitive Radio Networks and Spectrum Sensing
+Erkan ZERGEROĞLU,Prof. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Adaptive Control of Nonlinear Systems;Dynamics and Control of Mechanical Systems;Robotic Mechanisms and Dynamics;Control and Dynamics of Mobile Robots;Control and Stability of Dynamical Systems
+Yakup GENÇ,Doç. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Vision and Imaging;Advanced Neural Network Applications;Robotics and Sensor-Based Localization;Video Surveillance and Tracking Methods;Augmented Reality Applications
+Habil KALKAN,Doç. Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Spectroscopy and Chemometric Analyses;Remote-Sensing Image Classification;Industrial Vision Systems and Defect Detection;Machine Fault Diagnosis Techniques;Mycotoxins in Agriculture and Food
+Tülay AYYILDIZ,Dr. Öğr. Üyesi,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Pediatric Pain Management Techniques;Impact of Technology on Adolescents;Child Development and Digital Technology;Nursing care and research;Health and Wellbeing Research
+Alp Arslan BAYRAKÇİ,Dr. Öğr. Üyesi,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,VLSI and Analog Circuit Testing;VLSI and FPGA Design Techniques;Low-power high-performance VLSI design;Physical Unclonable Functions (PUFs) and Hardware Security;Radiation Effects in Electronics
+Gökhan KAYA,Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,"Science Education and Pedagogy;Educational Methods and Outcomes;Science Education and Perceptions;Science and Education Research;Language, Discourse, Communication Strategies"
+Fatma Nur ESİRCİ,Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Radiation Effects in Electronics;VLSI and Analog Circuit Testing;Physical Unclonable Functions (PUFs) and Hardware Security;Advanced Neural Network Applications;Remote-Sensing Image Classification
+Sibel GÜLMEZ,Dr.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Malware Detection Techniques;Security and Verification in Computing;Ethics in medical practice;Healthcare Education and Workforce Issues;Software Engineering Research
+Ferda ABBASOĞLU,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,EEG and Brain-Computer Interfaces;Emotion and Mood Recognition;ECG Monitoring and Analysis;Bioinformatics and Genomic Networks;Advanced Graph Neural Networks
+Enes ABDÜLHALİK,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,"Parallel Computing and Optimization Techniques;Metaheuristic Optimization Algorithms Research;Logic, programming, and type systems;Embedded Systems Design Techniques;Evolutionary Algorithms and Applications"
+Ümit Murat AKKAYA,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Dementia and Cognitive Impairment Research;Topic Modeling;Alzheimer's disease research and treatments;Natural Language Processing Techniques;Gene expression and cancer classification
+Zehra BİLİCİ,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Building Energy and Comfort Optimization;Energy Load and Power Forecasting;Online Learning and Analytics;Data Mining and Machine Learning Applications;Metaheuristic Optimization Algorithms Research
+Niyazi Mehmet CANSEVER,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Text and Document Classification Technologies;Artificial Intelligence in Law
+Burak DİKMEN,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Nasal Surgery and Airway Studies;Sinusitis and nasal conditions;Head and Neck Surgical Oncology;Oral and Maxillofacial Pathology;Bone Tumor Diagnosis and Treatments
+Zeliha ERİM,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Natural Language Processing Techniques;AI and HR Technologies
+Sümeyye ÜNSÜR,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Mobile Ad Hoc Networks;UAV Applications and Optimization;Opportunistic and Delay-Tolerant Networks
+Emirkan Burak YILMAZ,Arş. Gör.,Gebze Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Image Processing and 3D Reconstruction;Image Retrieval and Classification Techniques;3D Surveying and Cultural Heritage
+M. Elif KARSLIGİL,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Video Surveillance and Tracking Methods;Voice and Speech Disorders;Advanced Neural Network Applications;Autonomous Vehicle Technology and Safety;Medical Image Segmentation Techniques
+Amaç GÜVENSAN,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Context-Aware Activity Recognition Systems;Energy Efficient Wireless Sensor Networks;Traffic Prediction and Management Techniques;Human Mobility and Location-Based Analysis;Traffic control and management
+Banu DİRİ,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Natural Language Processing Techniques;Text and Document Classification Technologies;Sentiment Analysis and Opinion Mining;Software Engineering Research
+M. Fatih AMASYALI,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Natural Language Processing Techniques;Machine Learning and Data Classification;Robotics and Sensor-Based Localization;Domain Adaptation and Few-Shot Learning
+Gökhan BİLGİN,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,AI in cancer detection;Remote-Sensing Image Classification;Cell Image Analysis Techniques;Spectroscopy and Chemometric Analyses;Medical Image Segmentation Techniques
+Mehmet Sıddık AKTAŞ,Prof. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Scientific Computing and Data Management;Recommender Systems and Techniques;Web Data Mining and Analysis;Information Retrieval and Search Behavior
+Ali Can KARACA,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Advanced Data Compression Techniques;Advanced Image Fusion Techniques;Advanced Neural Network Applications;Spectroscopy and Chemometric Analyses
+Hamza Osman İLHAN,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Sperm and Testicular Function;Advanced Neural Network Applications;Digital Imaging for Blood Diseases;Cell Image Analysis Techniques;Medical Image Segmentation Techniques
+H. İrem TÜRKMEN,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Voice and Speech Disorders;Traffic Prediction and Management Techniques;Traffic control and management;Medical Image Segmentation Techniques;Speech Recognition and Synthesis
+Oğuz ALTUN,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Quantum Computing Algorithms and Architecture;Artificial Immune Systems Applications;Energy Load and Power Forecasting;Hand Gesture Recognition Systems
+Mustafa Utku KALAY,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Database Systems and Queries;Data Management and Algorithms;Data Mining Algorithms and Applications;Parallel Computing and Optimization Techniques;IoT and Edge/Fog Computing
+Göksel BİRİCİK,Doç. Dr.,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Text and Document Classification Technologies;Software Engineering Research;Software Engineering Techniques and Practices;Energy Load and Power Forecasting
+Furkan ÇAKMAK,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics and Sensor-Based Localization;Robotic Path Planning Algorithms;Reinforcement Learning in Robotics;Control and Dynamics of Mobile Robots;Robotics and Automated Systems
+Z. Cihan TAYŞİ,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Vehicular Ad Hoc Networks (VANETs);Energy Load and Power Forecasting;Stock Market Forecasting Methods;Embedded Systems and FPGA Design
+Erkan USLU,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Robotics and Sensor-Based Localization;Robotic Path Planning Algorithms;Reinforcement Learning in Robotics;Control and Dynamics of Mobile Robots;Advanced Neural Network Applications
+Yunus Emre SELÇUK,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Health Literacy and Information Accessibility;Job Satisfaction and Organizational Behavior;Healthcare Education and Workforce Issues;Occupational Health and Safety in Workplaces;Patient Satisfaction in Healthcare
+Himmet Toprak KESGİN,Dr. Öğr. Üyesi,Yıldız Teknik Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Natural Language Processing Techniques;Multimodal Machine Learning Applications;Domain Adaptation and Few-Shot Learning;Information Retrieval and Search Behavior
+Süleyman S. Kozat,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Advanced Adaptive Filtering Techniques;Neural Networks and Applications;Reinforcement Learning in Robotics
+Tolga Çukur,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Image and Signal Denoising Methods;Generative Adversarial Networks and Image Synthesis;Sparse and Compressive Sensing Techniques
+Cevdet Aykanat,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Matrix Theory and Algorithms;Distributed and Parallel Computing Systems;Computer Graphics and Visualization Techniques
+Erman Ayday,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Privacy-Preserving Technologies in Data;Cryptography and Data Security;Cloud Data Security Solutions;Adversarial Robustness in Machine Learning
+Billur Barshan,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Robotics and Sensor-Based Localization;Context-Aware Activity Recognition Systems
+Özgür Ulusoy,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Advanced Database Systems and Queries;Information Retrieval and Search Behavior;Distributed systems and fault tolerance;Data Management and Algorithms
+Varol Akman,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,"Logic, Reasoning, and Knowledge;AI-based Problem Solving and Planning;Computer Graphics and Visualization Techniques"
+Nail Akar,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Network Traffic and Congestion Control;Age of Information Optimization
+Uğur Güdükbay,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Computer Graphics and Visualization Techniques;3D Shape Modeling and Analysis;Video Analysis and Summarization;Image Retrieval and Classification Techniques;Video Surveillance and Tracking Methods
+Eray Tüzün,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Software Engineering Research;Advanced Software Engineering Methodologies;Software Testing and Debugging Techniques;Open Source Software Innovations
+Fazlı Can,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Information Retrieval and Search Behavior;Advanced Database Systems and Queries;Advanced Text Analysis Techniques;Advanced Clustering Algorithms Research
+Selim Aksoy,Prof. Dr.,Bilkent Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Image Retrieval and Classification Techniques;Advanced Image and Video Retrieval Techniques;Automated Road and Building Extraction
+Mehmet Önder Efe,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic and Control Systems;Neural Networks and Applications
+Suat Özdemir,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Security in Wireless Sensor Networks;Energy Efficient Wireless Sensor Networks;IoT and Edge/Fog Computing;Internet of Things and AI
+Pınar Duygulu,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Image Retrieval and Classification Techniques;Advanced Image and Video Retrieval Techniques;Video Analysis and Summarization;Multimodal Machine Learning Applications;Handwritten Text Recognition Techniques
+Erkut Erdem,Prof. Dr.,Hacettepe Üniversitesi,Bilgisayar Mühendisliği,Multimodal Machine Learning Applications;Generative Adversarial Networks and Image Synthesis;Advanced Neural Network Applications;Image Retrieval and Classification Techniques;Visual Attention and Saliency Detection
+Ahmet Murat Tekalp,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Image and Video Quality Assessment;Advanced Image Processing Techniques;Video Surveillance and Tracking Methods;Advanced Data Compression Techniques
+Öznur Özkasap,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Peer-to-Peer Network Technologies;Opportunistic and Delay-Tolerant Networks;Blockchain Technology Applications and Security;Distributed systems and fault tolerance;Network Traffic and Congestion Control
+Tevfik Metin Sezgin,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Interactive and Immersive Displays;3D Shape Modeling and Analysis;Usability and User Interface Design;Handwritten Text Recognition Techniques
+Engin Erzin,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Speech and Audio Processing;Speech Recognition and Synthesis;Emotion and Mood Recognition;Human Motion and Animation;Music and Audio Processing
+Y. Yemez,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,3D Shape Modeling and Analysis;Speech and Audio Processing;Computer Graphics and Visualization Techniques;Image Retrieval and Classification Techniques;Human Motion and Animation
+Deniz Yüret,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing Techniques;Topic Modeling;Speech and dialogue systems;Sentiment Analysis and Opinion Mining
+Aykut Erdem,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Multimodal Machine Learning Applications;Generative Adversarial Networks and Image Synthesis;Image Retrieval and Classification Techniques;Topic Modeling;Advanced Neural Network Applications
+Erkut Erdem,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Multimodal Machine Learning Applications;Generative Adversarial Networks and Image Synthesis;Advanced Neural Network Applications;Image Retrieval and Classification Techniques;Visual Attention and Saliency Detection
+Ali Hürriyetoğlu,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Sentiment Analysis and Opinion Mining;Natural Language Processing Techniques;Text and Document Classification Technologies
+Alptekın Küpçü,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Cryptography and Data Security;Cloud Data Security Solutions;Blockchain Technology Applications and Security;Advanced Authentication Protocols Security;Privacy-Preserving Technologies in Data
+Alper Tunga Erdogan,Prof. Dr.,Koç Üniversitesi,Bilgisayar Mühendisliği,Advanced Adaptive Filtering Techniques;Blind Source Separation Techniques;Speech and Audio Processing
+Erkay Savaş,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Cryptographic Implementations and Security;Cryptography and Residue Arithmetic;Cryptography and Data Security;Cloud Data Security Solutions
+Albert William Levi,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Advanced Authentication Protocols Security;Cryptography and Data Security;Security in Wireless Sensor Networks;Energy Efficient Wireless Sensor Networks
+Esra Erdem,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,"Logic, Reasoning, and Knowledge;AI-based Problem Solving and Planning;Multi-Agent Systems and Negotiation;Constraint Satisfaction and Optimization"
+Özcan Öztürk,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Embedded Systems Design Techniques;Real-Time Systems Scheduling;Interconnection Networks and Systems
+Kamer Kaya,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Graph Theory and Algorithms;Parallel Computing and Optimization Techniques;Complexity and Algorithms in Graphs;Cryptography and Data Security
+Berrin A. Yanikoglu,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Handwritten Text Recognition Techniques;Advanced Neural Network Applications;Sentiment Analysis and Opinion Mining;Biometric Identification and Security;User Authentication and Security Systems
+Erchan Aptoula,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Advanced Neural Network Applications;Image Retrieval and Classification Techniques;Domain Adaptation and Few-Shot Learning
+Özgür Erçetin,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Age of Information Optimization;Network Traffic and Congestion Control;Mobile Ad Hoc Networks;Wireless Networks and Protocols
+Yücel Saygın,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Privacy-Preserving Technologies in Data;Data Management and Algorithms;Sentiment Analysis and Opinion Mining;Cloud Data Security Solutions
+Selim Saffet Balcisoy,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Interactive and Immersive Displays;Computer Graphics and Visualization Techniques;Data Visualization and Analytics;Augmented Reality Applications;Virtual Reality Applications and Impacts
+Cemal Yılmaz,Prof. Dr.,Sabancı Üniversitesi,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;Software Engineering Techniques and Practices;Advanced Software Engineering Methodologies;Software Engineering Research;Software System Performance and Reliability
+Orhan Dağdevıren,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Mobile Ad Hoc Networks;Security in Wireless Sensor Networks;Complexity and Algorithms in Graphs
+Tahsin Öner,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Advanced Algebra and Logic;Fuzzy Logic and Control Systems
+Oğuz Dikenelli,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Multi-Agent Systems and Negotiation;Semantic Web and Ontologies;Advanced Software Engineering Methodologies;Access Control and Trust;Service-Oriented Architecture and Web Services
+Geylani Kardaş,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Model-Driven Software Engineering Techniques;Multi-Agent Systems and Negotiation;Advanced Software Engineering Methodologies;Semantic Web and Ontologies;Embedded Systems Design Techniques
+Özgü Can,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Semantic Web and Ontologies;Access Control and Trust;Network Security and Intrusion Detection;Privacy-Preserving Technologies in Data;Information and Cyber Security
+Hasan Bulut,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Service-Oriented Architecture and Web Services;Distributed systems and fault tolerance;Advanced Database Systems and Queries
+Tarık Kışla,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing Techniques;Topic Modeling;Educational Technology and E-Learning
+Radosveta İvanova SOKULLU,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Wireless Networks and Protocols;Mobile Ad Hoc Networks;IoT and Edge/Fog Computing
+Muge Fesci Sayit,Prof. Dr.,Ege Üniversitesi,Bilgisayar Mühendisliği,Network Traffic and Congestion Control;Software-Defined Networks and 5G;Image and Video Quality Assessment;Caching and Content Delivery;Peer-to-Peer Network Technologies
+Derya Birant,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Data Mining Algorithms and Applications;Machine Learning and Data Classification;Advanced Clustering Algorithms Research;Text and Document Classification Technologies
+Efendi N. Nasibov,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic and Control Systems;Advanced Clustering Algorithms Research;Data Mining and Machine Learning Applications
+Gökhan Dalkılıç,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Advanced Authentication Protocols Security;Cryptographic Implementations and Security;Network Security and Intrusion Detection;RFID technology advancements;IoT and Edge/Fog Computing
+Semih Utku,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,RFID technology advancements;Sentiment Analysis and Opinion Mining;Blockchain Technology Applications and Security;Image Retrieval and Classification Techniques
+Fidan Nuriyeva,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,Complexity and Algorithms in Graphs;Metaheuristic Optimization Algorithms Research
+Mehmet Hilal Özcanhan,Prof. Dr.,Dokuz Eylül Üniversitesi,Bilgisayar Mühendisliği,RFID technology advancements;Advanced Authentication Protocols Security;Cryptographic Implementations and Security;IoT and Edge/Fog Computing
+Şeref Sağıroğlu,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Biometric Identification and Security;Neural Networks and Applications;Information and Cyber Security;Privacy-Preserving Technologies in Data;Network Security and Intrusion Detection
+Muhammet Ali Akcayol,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic and Control Systems;Information Retrieval and Search Behavior;Mobile Ad Hoc Networks;Wireless Networks and Protocols;Network Traffic and Congestion Control
+Hüseyin Polat,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Privacy-Preserving Technologies in Data;Recommender Systems and Techniques;Network Security and Intrusion Detection
+Murat Yılmaz,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Software Engineering Research;Advanced Software Engineering Methodologies
+Murat Dener,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Security in Wireless Sensor Networks;Network Security and Intrusion Detection
+İbrahim Alper Doğru,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Advanced Malware Detection Techniques;Spam and Phishing Detection;Security and Verification in Computing;Network Security and Intrusion Detection;Hate Speech and Cyberbullying Detection
+Nursel Yalçın,Prof. Dr.,Gazi Üniversitesi,Bilgisayar Mühendisliği,Speech Recognition and Synthesis;Information and Cyber Security;Speech and Audio Processing;Speech and dialogue systems;Digital and Cyber Forensics
+Cüneyt Bayılmış,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks and Protocols;Advanced Neural Network Applications;Energy Efficient Wireless Sensor Networks
+Emrah Aydemir,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Biometric Identification and Security;Text and Document Classification Technologies
+Nejat Yumuşak,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Neural Networks and Applications
+Devrim Akgün,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Image Retrieval and Classification Techniques;Advanced Neural Network Applications;Computer Science and Engineering;Network Security and Intrusion Detection
+Celal Çeken,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks and Protocols;Wireless Communication Networks Research;Energy Efficient Wireless Sensor Networks
+Cemil Öz,Prof. Dr.,Sakarya Üniversitesi,Bilgisayar Mühendisliği,Hand Gesture Recognition Systems;Gaze Tracking and Assistive Technology;Advanced Neural Network Applications;Context-Aware Activity Recognition Systems;Computer Graphics and Visualization Techniques
+İbrahim Yücel Özbek,Prof. Dr.,Atatürk Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Speech and Audio Processing;Speech Recognition and Synthesis;Music and Audio Processing
+Ahmet Arslan,Prof. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Fuzzy Logic and Control Systems;Metaheuristic Optimization Algorithms Research;Data Mining and Machine Learning Applications
+Nurettin Doğan,Prof. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Chaos-based Image/Signal Encryption;Computer Science and Engineering;Advanced Steganography and Watermarking Techniques
+Humar Kahramanlı,Prof. Dr.,Selçuk Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Artificial Immune Systems Applications;Metaheuristic Optimization Algorithms Research;Neural Networks and Applications
+Onur Demirörs,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Software Engineering Research;Advanced Software Engineering Methodologies;Model-Driven Software Engineering Techniques
+Fevzi Belli,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;Formal Methods in Verification;Advanced Software Engineering Methodologies;Software Engineering Techniques and Practices;Software Reliability and Analysis Research
+Tuğkan Tuğlular,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;Software Engineering Techniques and Practices;Advanced Software Engineering Methodologies;Model-Driven Software Engineering Techniques;Network Security and Intrusion Detection
+Tolga Ayav,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;Formal Methods in Verification;VLSI and Analog Circuit Testing;Embedded Systems Design Techniques;Real-Time Systems Scheduling
+Yalın Baştanlar,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Advanced Vision and Imaging;Advanced Image and Video Retrieval Techniques;Robotics and Sensor-Based Localization
+F. Acar Savacı,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Neural Networks and Applications;Music and Audio Processing
+Selma Tekır,Prof. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Topic Modeling;Sentiment Analysis and Opinion Mining;Natural Language Processing Techniques;Software Engineering Research
+Orhun Kara,Doç. Dr.,İzmir Yüksek Teknoloji Enstitüsü,Bilgisayar Mühendisliği,Cryptographic Implementations and Security;Cryptography and Residue Arithmetic;Cryptography and Data Security
+Ali C. Begen,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Network Traffic and Congestion Control;Image and Video Quality Assessment;Caching and Content Delivery;Video Coding and Compression Technologies
+M. Reha Civanlar,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Image and Video Quality Assessment;Network Traffic and Congestion Control;Advanced Data Compression Techniques
+Hasan Sözer,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Software Testing and Debugging Techniques;Advanced Software Engineering Methodologies;Software Engineering Research;Model-Driven Software Engineering Techniques;Software Engineering Techniques and Practices
+İlker Hamzaoğlu,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Advanced Data Compression Techniques;Embedded Systems Design Techniques;Digital Filter Design and Implementation
+Olcay Taner Yıldız,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Natural Language Processing Techniques;Topic Modeling;Machine Learning and Data Classification;Data Mining and Machine Learning Applications
+Ethem Alpaydın,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Neural Networks and Applications;Machine Learning and Data Classification;Machine Learning and Algorithms;Data Mining and Machine Learning Applications;Machine Learning and ELM
+Hasan F. Ateş,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Advanced Data Compression Techniques;Advanced Neural Network Applications;Image and Video Quality Assessment;Video Surveillance and Tracking Methods
+İsmail Arı,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Advanced Database Systems and Queries;Cloud Computing and Resource Management;Data Mining Algorithms and Applications;Data Management and Algorithms;Software System Performance and Reliability
+A. Tanju Erdem,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Video Surveillance and Tracking Methods;Speech and Audio Processing;Advanced Vision and Imaging;Advanced Image Processing Techniques
+Cenk Demiroğlu,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Speech Recognition and Synthesis;Speech and Audio Processing;Emotion and Mood Recognition;Biometric Identification and Security
+İsmail Aktürk,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Distributed and Parallel Computing Systems;Embedded Systems Design Techniques;Energy Efficiency in Computing;Distributed systems and fault tolerance
+Kübra Kalkan,Prof. Dr.,Özyeğin Üniversitesi,Bilgisayar Mühendisliği,Blockchain Technology Applications and Security;IoT and Edge/Fog Computing;Software-Defined Networks and 5G;Blockchain Technology in Education and Learning;Network Security and Intrusion Detection
+İbrahim Akman,Prof. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Software Engineering Research;Usability and User Interface Design
+Murat Koyuncu,Prof. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Advanced Database Systems and Queries;Fuzzy Logic and Control Systems;Data Management and Algorithms;Image Retrieval and Classification Techniques;Energy Efficient Wireless Sensor Networks
+Gökhan Şengül,Prof. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Image Retrieval and Classification Techniques;Advanced Neural Network Applications
+Hürevren Kılıç,Doç. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Cellular Automata and Applications;Multi-Agent Systems and Negotiation;Software Engineering Research;Neural Networks and Applications
+Beytullah Yildiz,Doç. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Service-Oriented Architecture and Web Services;Topic Modeling;Distributed and Parallel Computing Systems;Distributed systems and fault tolerance;Text and Document Classification Technologies
+Hakan Tora,Doç. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Speech and Audio Processing;Speech Recognition and Synthesis;Face and Expression Recognition;Neural Networks and Applications
+Saeid Kazemzadeh Azad,Doç. Dr.,Atılım Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Advanced Multi-Objective Optimization Algorithms
+Mustafa Sert,Prof. Dr.,Başkent Üniversitesi,Bilgisayar Mühendisliği,Music and Audio Processing;Speech Recognition and Synthesis;Video Analysis and Summarization;Image Retrieval and Classification Techniques;Speech and Audio Processing
+Emre Sümer,Prof. Dr.,Başkent Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Automated Road and Building Extraction;Advanced Neural Network Applications;Medical Image Segmentation Techniques
+Hamit Erdem,Prof. Dr.,Başkent Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Speech Recognition and Synthesis;Speech and Audio Processing;Advanced Neural Network Applications
+Murat Paşa Uysal,Doç. Dr.,Başkent Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Advanced Software Engineering Methodologies;Software Engineering Research;Teaching and Learning Programming
+Hayri Sever,Prof. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Information Retrieval and Search Behavior;Data Mining Algorithms and Applications;Rough Sets and Fuzzy Logic;Natural Language Processing Techniques
+Gül Tokdemir,Prof. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Software Engineering Research;Model-Driven Software Engineering Techniques;Usability and User Interface Design
+Mehmet Resit Tolun,Doç. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Data Mining Algorithms and Applications;Video Coding and Compression Technologies;Image and Video Quality Assessment;Advanced Data Compression Techniques
+Tolga Pusatlı,Doç. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Software Engineering Techniques and Practices;Information and Cyber Security;Software Engineering Research;User Authentication and Security Systems
+Barbaros Preveze,Doç. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks and Protocols;Mobile Ad Hoc Networks;Network Traffic and Congestion Control;Cognitive Radio Networks and Spectrum Sensing
+Serdar Arslan,Doç. Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Advanced Image and Video Retrieval Techniques;Image Retrieval and Classification Techniques;Topic Modeling;Information Retrieval and Search Behavior;Sentiment Analysis and Opinion Mining
+Talha Karadeniz,Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Image Retrieval and Classification Techniques;Data Mining and Machine Learning Applications;Video Analysis and Summarization;Advanced Image and Video Retrieval Techniques
+Abdül Kadir Görür,Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Text and Document Classification Technologies;Software Engineering Research;Software Engineering Techniques and Practices
+Ulaş Beldek,Dr.,Çankaya Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Evolutionary Algorithms and Applications;Neural Networks and Applications;Fuzzy Logic and Control Systems
+Murat Ekіncі,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Biometric Identification and Security;Video Surveillance and Tracking Methods;Human Pose and Action Recognition
+Temel Kayıkçıoğlu,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Gaze Tracking and Assistive Technology
+Güzin Ulutaş,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;Digital Media Forensic Detection;Chaos-based Image/Signal Encryption;Cryptography and Data Security;Image Retrieval and Classification Techniques
+Vasif V. Nabiyev,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;Chaos-based Image/Signal Encryption;Face recognition and analysis;Digital Media Forensic Detection;Image Retrieval and Classification Techniques
+Fevzi Karslı,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Automated Road and Building Extraction;Satellite Image Processing and Photogrammetry;Remote-Sensing Image Classification
+Hamdi Tolga Kahraman,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Advanced Multi-Objective Optimization Algorithms;Data Mining and Machine Learning Applications
+Mustafa Ulutaş,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;Chaos-based Image/Signal Encryption;Digital Media Forensic Detection;Cryptography and Data Security
+Bekır Dızdaroğlu,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Image and Signal Denoising Methods;Image Enhancement Techniques;Advanced Image Processing Techniques;Medical Image Segmentation Techniques;Computer Science and Engineering
+Önder Aydemir,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Gaze Tracking and Assistive Technology
+Tuğrul Çavdar,Prof. Dr.,Karadeniz Teknik Üniversitesi,Bilgisayar Mühendisliği,Wireless Communication Networks Research;Cognitive Radio Networks and Spectrum Sensing;Metaheuristic Optimization Algorithms Research
+Derviş Karaboğa,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Artificial Immune Systems Applications;Fuzzy Logic and Control Systems;Artificial Intelligence Applications
+Nurhan Karaboğa,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Digital Filter Design and Implementation;Advanced Adaptive Filtering Techniques;Metaheuristic Optimization Algorithms Research;Image and Signal Denoising Methods
+Veysel Aslantaş,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Image Enhancement Techniques;Advanced Steganography and Watermarking Techniques;Advanced Vision and Imaging
+Alper Baştürk,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Image and Signal Denoising Methods;Image Enhancement Techniques;Advanced Neural Network Applications;Metaheuristic Optimization Algorithms Research;Advanced Image Processing Techniques
+Lale Özbakır,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Metaheuristic Optimization Algorithms Research;Data Mining Algorithms and Applications
+Emel Kızılkaya Aydoğan,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Rough Sets and Fuzzy Logic
+Mete Çelik,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Data Mining Algorithms and Applications;Data Management and Algorithms;Time Series Analysis and Forecasting;Data Mining and Machine Learning Applications
+Mehmet Emin Yüksel,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Image and Signal Denoising Methods;Image Enhancement Techniques;Advanced Image Processing Techniques;Neural Networks and Applications
+Selçuk Aslan,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Artificial Immune Systems Applications;Parallel Computing and Optimization Techniques
+Celal Öztürk,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Evolutionary Algorithms and Applications;Advanced Neural Network Applications;Energy Efficient Wireless Sensor Networks;Mobile Ad Hoc Networks
+Bahriye Akay,Prof. Dr.,Erciyes Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Artificial Immune Systems Applications;Evolutionary Algorithms and Applications;AI in cancer detection
+Serkan Akoğul,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Advanced Clustering Algorithms Research;Bayesian Methods and Mixture Models
+Tufan Turacı,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Advanced Graph Theory Research;Graph Labeling and Dimension Problems;Complexity and Algorithms in Graphs;Graph Theory and Algorithms
+Elif Haytaoğlu,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Advanced Data Storage Technologies;Error Correcting Code Techniques;Energy Efficient Wireless Sensor Networks;Mobile Ad Hoc Networks
+Gürhan Gündüz,Doç. Dr.,Pamukkale Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Cloud Computing and Resource Management;Network Traffic and Congestion Control;Parallel Computing and Optimization Techniques;Software System Performance and Reliability
+Mustafa Demirci,Prof. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Advanced Algebra and Logic;Rough Sets and Fuzzy Logic
+Alper Bilge,Prof. Dr.,Akdeniz Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems and Techniques;Privacy-Preserving Technologies in Data;Information Retrieval and Search Behavior;Spam and Phishing Detection
+Bilal Alataş,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Data Mining and Machine Learning Applications;Data Mining Algorithms and Applications;Artificial Immune Systems Applications;Sentiment Analysis and Opinion Mining
+Mehmet Bayğın,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Advanced Neural Network Applications
+Resul Daş,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Network Security and Intrusion Detection;Information and Cyber Security;Internet Traffic Analysis and Secure E-voting
+Mehmet Kaya,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Data Mining Algorithms and Applications;Recommender Systems and Techniques;Information Retrieval and Data Mining
+Engin Avcı,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;AI in cancer detection;Wireless Signal Modulation Classification;Machine Learning and ELM
+Fatih Özkaynak,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Chaos-based Image/Signal Encryption;Cryptographic Implementations and Security;Computer Science and Engineering
+Ahmet Çınar,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;AI in cancer detection
+Burak Taşçı,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Advanced Neural Network Applications;AI in cancer detection
+Muhammet Baykara,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Network Security and Intrusion Detection;Spam and Phishing Detection;Emotion and Mood Recognition;Hate Speech and Cyberbullying Detection
+Galip Aydın,Prof. Dr.,Fırat Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Service-Oriented Architecture and Web Services
+Cemil Çolak,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;AI in cancer detection
+Ali Karcı,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Graph Theory and Algorithms;Complexity and Algorithms in Graphs
+İpek Balıkçı Çiçek,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;AI in cancer detection;Explainable Artificial Intelligence (XAI)
+Ömer Faruk Alçin,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Emotion and Mood Recognition;Machine Learning and ELM;Neural Networks and Applications
+Ali Arı,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Brain Tumor Detection and Classification;AI in cancer detection
+Kazım Hanbay,Prof. Dr.,İnönü Üniversitesi,Bilgisayar Mühendisliği,Image Retrieval and Classification Techniques;Advanced Neural Network Applications;Medical Image Segmentation Techniques
+Ahmet Sayar,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Distributed and Parallel Computing Systems;Service-Oriented Architecture and Web Services;Cloud Computing and Resource Management;Advanced Neural Network Applications
+Sarp Ertürk,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Video Coding and Compression Technologies;Advanced Data Compression Techniques
+Süleyman Eken,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Cloud Computing and Resource Management;Advanced Neural Network Applications;Advanced Database Systems and Queries;Satellite Image Processing and Photogrammetry
+Adnan Kavak,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Direction-of-Arrival Estimation Techniques;Wireless Communication Networks Research
+Oğuzhan Urhan,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Video Coding and Compression Technologies;Advanced Data Compression Techniques;Image and Video Quality Assessment;Video Surveillance and Tracking Methods;Advanced Neural Network Applications
+Suhap Şahın,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Embedded Systems Design Techniques;Numerical Methods and Algorithms;Neural Networks and Applications
+Kerem Küçük,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Direction-of-Arrival Estimation Techniques;Network Security and Intrusion Detection;Energy Efficient Wireless Sensor Networks;IoT and Edge/Fog Computing
+Zeynep Hilal Kilimci,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Sentiment Analysis and Opinion Mining;Speech Recognition and Synthesis;Text and Document Classification Technologies
+Yaşar Becerikli,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Neural Networks and Applications;Advanced Neural Network Applications;Fuzzy Logic and Control Systems;Embedded Systems Design Techniques
+Sevinç İlhan Omurca,Prof. Dr.,Kocaeli Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Sentiment Analysis and Opinion Mining;Text and Document Classification Technologies;Natural Language Processing Techniques;Advanced Text Analysis Techniques
+Korhan Cengiz,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Internet of Things and AI;IoT and Edge/Fog Computing;Metaheuristic Optimization Algorithms Research
+Gürkan Tuna,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Information and Cyber Security;Network Security and Intrusion Detection
+Muharrem Tolga Sakallı,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Cryptographic Implementations and Security;Cryptography and Residue Arithmetic;Computer Science and Engineering;Chaos-based Image/Signal Encryption
+Altan Mesut,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Advanced Data Compression Techniques;Video Coding and Compression Technologies;Advanced Database Systems and Queries;Natural Language Processing Techniques
+Tarık Yerlikaya,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Cryptography and Residue Arithmetic;Cryptographic Implementations and Security;Cryptography and Data Security;Web Data Mining and Analysis;Computer Science and Engineering
+Oğuzhan Erdem,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Network Packet Processing and Optimization;Software-Defined Networks and 5G;Advanced Neural Network Applications
+Aydın Carus,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Network Packet Processing and Optimization;Advanced Data Compression Techniques;Natural Language Processing Techniques;Video Coding and Compression Technologies
+Emır Öztürk,Prof. Dr.,Trakya Üniversitesi,Bilgisayar Mühendisliği,Advanced Data Compression Techniques;Advanced Database Systems and Queries;Advanced Steganography and Watermarking Techniques;Video Coding and Compression Technologies
+Kemal Özkan,Prof. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Image and Signal Denoising Methods;Image Retrieval and Classification Techniques;Advanced Image Processing Techniques;Advanced Neural Network Applications
+Hakan Çevıkalp,Prof. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Face and Expression Recognition;Advanced Neural Network Applications;Face recognition and analysis;Machine Learning and Data Classification;Advanced Image and Video Retrieval Techniques
+Erol Seke,Prof. Dr.,Eskişehir Osmangazi Üniversitesi,Bilgisayar Mühendisliği,Advanced Image Processing Techniques;Image and Signal Denoising Methods;Video Coding and Compression Technologies;Image Enhancement Techniques;Image and Video Quality Assessment
+Zeynel Cebecí,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Advanced Clustering Algorithms Research;Data Mining and Machine Learning Applications;Bayesian Methods and Mixture Models
+Selma Ayşe Özel,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Text and Document Classification Technologies;Information Retrieval and Search Behavior;Topic Modeling;Web Data Mining and Analysis;Sentiment Analysis and Opinion Mining
+Umut Orhan,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Gaze Tracking and Assistive Technology;Topic Modeling;Natural Language Processing Techniques;Emotion and Mood Recognition
+Mustafa Oral,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Evolutionary Algorithms and Applications;Neural Networks and Applications
+Hayrullah Ayık,Prof. Dr.,Çukurova Üniversitesi,Bilgisayar Mühendisliği,semigroups and automata theory;Advanced Algebra and Logic
+Cem Ünsalan,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Automated Road and Building Extraction;Advanced Neural Network Applications
+Oğuz Bayat,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Wireless Communication Networks Research;Metaheuristic Optimization Algorithms Research;Error Correcting Code Techniques
+Şebnem Baydere,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;IoT and Edge/Fog Computing;Context-Aware Activity Recognition Systems;Network Traffic and Congestion Control
+Gürhan Küçük,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Parallel Computing and Optimization Techniques;Real-Time Systems Scheduling;Embedded Systems Design Techniques;Network Packet Processing and Optimization
+Mert Özkaya,Prof. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Advanced Software Engineering Methodologies;Model-Driven Software Engineering Techniques;Software Engineering Techniques and Practices;Formal Methods in Verification
+Emin Erkan Korkmaz,Doç. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Evolutionary Algorithms and Applications;Advanced Clustering Algorithms Research;Natural Language Processing Techniques;Neural Networks and Applications
+Bekir Tevfik Akgün,Doç. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Advanced Data Compression Techniques;Computer Graphics and Visualization Techniques;Advanced Data Storage Technologies
+Onur Demir,Doç. Dr.,Yeditepe Üniversitesi,Bilgisayar Mühendisliği,Network Packet Processing and Optimization;Network Security and Intrusion Detection;Security and Verification in Computing;Parallel Computing and Optimization Techniques;Network Traffic and Congestion Control
+Md Baharul Islam,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Advanced Image Processing Techniques;Advanced Vision and Imaging;Generative Adversarial Networks and Image Synthesis;Human Pose and Action Recognition
+Adem Karahoca,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Data Mining and Machine Learning Applications;Usability and User Interface Design
+Ömer Melih Gül,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Energy Efficient Wireless Sensor Networks;Age of Information Optimization
+Fatih Kahraman,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Face and Expression Recognition;Face recognition and analysis
+C. Okan Sakar,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Topic Modeling;Face and Expression Recognition
+Yücel Batu Salman,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Usability and User Interface Design;User Authentication and Security Systems;Recommender Systems and Techniques
+Süreyya Akyüz,Prof. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Machine Learning and Data Classification;Stochastic Gradient Optimization Techniques;Data Mining and Machine Learning Applications;Machine Learning and Algorithms
+Masum Shah Junayed,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;AI in cancer detection;Medical Image Segmentation Techniques;Domain Adaptation and Few-Shot Learning
+Tevfik Aytekin,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Recommender Systems and Techniques;Information Retrieval and Search Behavior;Stochastic Gradient Optimization Techniques;Topic Modeling
+Duygu Çakır,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Face recognition and analysis;Emotion and Mood Recognition;Face and Expression Recognition;Advanced Neural Network Applications;Domain Adaptation and Few-Shot Learning
+Yalçın Çekiç,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Advanced Steganography and Watermarking Techniques;Advanced Data Compression Techniques;Digital Media Forensic Detection
+Ece Gelal Soyak,Doç. Dr.,Bahçeşehir Üniversitesi,Bilgisayar Mühendisliği,Mobile Ad Hoc Networks;Wireless Networks and Protocols;Energy Efficient Wireless Sensor Networks
+Nima Jafari Navimipour,Prof. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Quantum-Dot Cellular Automata;Cloud Computing and Resource Management;Cellular Automata and Applications;Metaheuristic Optimization Algorithms Research;IoT and Edge/Fog Computing
+E. Fatih Yetkin,Prof. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Matrix Theory and Algorithms;Parallel Computing and Optimization Techniques;Numerical Methods and Algorithms;Distributed systems and fault tolerance
+Arif Selçuk Öğrencı,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Neural Networks and Applications;Anomaly Detection Techniques and Applications
+Rahim Dehkharghani,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Sentiment Analysis and Opinion Mining;Topic Modeling;Natural Language Processing Techniques;Metaheuristic Optimization Algorithms Research;Emotion and Mood Recognition
+Hüseyin Fuat Alsan,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Anomaly Detection Techniques and Applications;Generative Adversarial Networks and Image Synthesis;Multimodal Machine Learning Applications;Software System Performance and Reliability
+Öznur Yaşar Diner,Doç. Dr.,Kadir Has Üniversitesi,Bilgisayar Mühendisliği,Advanced Graph Theory Research;Complexity and Algorithms in Graphs;Graph Labeling and Dimension Problems
+Refik Samet,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,AI in cancer detection;Network Security and Intrusion Detection
+Erkan Bostancı,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Advanced Neural Network Applications;Advanced Image and Video Retrieval Techniques;Image Retrieval and Classification Techniques;Augmented Reality Applications
+Ö. Tolga Altınöz,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Metaheuristic Optimization Algorithms Research;Advanced Multi-Objective Optimization Algorithms;Evolutionary Algorithms and Applications
+Oğuz Güngör,Prof. Dr.,Ankara Üniversitesi,Bilgisayar Mühendisliği,Remote-Sensing Image Classification;Satellite Image Processing and Photogrammetry
+Ensar Arif Sağbaş,Doç. Dr.,Muğla Sıtkı Koçman Üniversitesi,Bilgisayar Mühendisliği,Context-Aware Activity Recognition Systems;Emotion and Mood Recognition
+Sedat Atmaca,Doç. Dr.,Muğla Sıtkı Koçman Üniversitesi,Bilgisayar Mühendisliği,Wireless Networks and Protocols;Energy Efficient Wireless Sensor Networks;Wireless Communication Networks Research;Cognitive Radio Networks and Spectrum Sensing
