@@ -97,7 +97,7 @@ def menu_yazdir() -> None:
     print("  9)  Benzer üniversiteler")
     print("  10) Üniversiteler arası işbirliği önerileri")
     print("  11) Nadir alanlar")
-    print("  12) Danışman önerisi")
+    print("  12) Danışman önerisi (Jaccard)")
     print("  13) Genel ağ görselleştir ")
     print("  14) Alt graf görselleştir")
     print("  15) Etkileşimli ağ oluştur ve aç")
@@ -315,7 +315,7 @@ def cli_baslat(akademisyenler: list, graflar: dict) -> None:
                 if not merkez:
                     print("Uyarı: Merkez düğüm adı boş bırakılamaz.")
                     continue
-                yol = gorsel.alt_graf_ciz(merkez=merkez, dosya_adi="alt_graf.png{tur}", graf_turu=tur) #kaydedilen görselin yolu tutulur
+                yol = gorsel.alt_graf_ciz(merkez=merkez, dosya_adi=f"alt_graf.png{tur}", graf_turu=tur) #kaydedilen görselin yolu tutulur
                 print(f" Alt graf görseli kaydedildi: {yol}")
 
             elif secim == "15":
@@ -328,14 +328,24 @@ def cli_baslat(akademisyenler: list, graflar: dict) -> None:
                 print(f" Etkileşimli ağ oluşturuldu: {yol}")
 
             elif secim == "16":
-                #Performans karşılaştırma fonksiyonunu yükleyip çalıştırarak ölçüm sonucunu ekrana basar 
+                #Performans karşılaştırma fonksiyonunu yükleyip çalıştırarak ölçüm sonucunu ekrana basar
                 try:
-                    from performans import performans_karsilastir
+                    from performans import karsilastirma_tablosu, sentetik_akademikler
                 except ImportError:
                     print("Uyarı: 'performans.py' dosyasında performans_karsilastir fonksiyonu bulunamadı.")
                     continue
                 print("Ölçüm yapılıyor, lütfen bekleyin...")
-                print(performans_karsilastir(akademisyenler)) #fonksiyon çağrılıyor
+                #Tüm akademisyenlerin konularını tekrarsız ve alfabetik sıralı bir havuz listesinde toplar
+                alan_havuzu = sorted({alan for ak in akademisyenler for alan in ak.konular})
+                veri_kumeleri = [
+                    ("Gercek veri", akademisyenler, 20),
+                    ("Sentetik", sentetik_akademikler(250, alan_havuzu), 5),
+                    ("Sentetik", sentetik_akademikler(500, alan_havuzu), 3),
+                    ("Sentetik", sentetik_akademikler(1000, alan_havuzu), 3),
+                ]
+                print("\n--- Benzerlik hesabi: brute force ve inverted index ---\n")
+                # İki yöntemin süre, karşılaştırma sayısı ve hızlanma oranlarını tablo halinde ekrana basar
+                karsilastirma_tablosu(veri_kumeleri)
 
             elif secim == "17":
                 #Hiyerarşik alan ağacını listeler ve uygun olan 10 danışmanı önerir
