@@ -315,7 +315,7 @@ def cli_baslat(akademisyenler: list, graflar: dict) -> None:
                 if not merkez:
                     print("Uyarı: Merkez düğüm adı boş bırakılamaz.")
                     continue
-                yol = gorsel.alt_graf_ciz(merkez=merkez, dosya_adi=f"alt_graf.png{tur}", graf_turu=tur) #kaydedilen görselin yolu tutulur
+                yol = gorsel.alt_graf_ciz(merkez=merkez, dosya_adi=f"alt_graf_{tur}.png", graf_turu=tur) #kaydedilen görselin yolu tutulur
                 print(f" Alt graf görseli kaydedildi: {yol}")
 
             elif secim == "15":
